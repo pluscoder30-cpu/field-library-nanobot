@@ -1,0 +1,31 @@
+{
+  "source": {
+    "project": "ProDy",
+    "version": "2.6.1",
+    "metadata_url": "https://pypi.org/pypi/ProDy/json",
+    "sdist_name": "prody-2.6.1.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/09/bd/2fbeee84c1f314d9fc502c4bf434eafc83d375aa53a4a46e9574b41e665b/prody-2.6.1.tar.gz",
+    "sdist_bytes": 35099850,
+    "published_sha256": "911a8ca3ea7c5f8cd1a9c632e7d7f6e09ea1937db84d147030d08ff8c44b200b",
+    "computed_sha256": "911a8ca3ea7c5f8cd1a9c632e7d7f6e09ea1937db84d147030d08ff8c44b200b",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 117136
+  },
+  "licence": "MIT License (upstream, LICENSE.rst in the fetched tree); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "ProDy's protein dynamics and structural analysis surface in field form: structure coordinates land as ResidentArrays (SIL-07); centroid, RMSD (direct and centroid-aligned), radius of gyration, and the pairwise distance matrix are computed over the read-back coordinates with every difference and norm carried through WaveScalar (SIL-12). STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

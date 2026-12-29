@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "NanoVerify",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source: /home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-D.md, Category D entry 18 (NanoVerify) \u2014 design source, no archive",
+  "sdist_name": "design source, no archive",
+  "sdist_url": "/home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-D.md (Category D entry 18) \u2014 design source, no archive",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive \u2014 no digest published)",
+  "computed_sha256": "design source, no archive \u2014 no archive digest computed; the design file stands as the source",
+  "match": "design source, no archive \u2014 the CATEGORY-D.md design entry is the source of record, stated plainly"
+ },
+ "licence": "Created for Chris Ayotte's NanoCore (Category D design, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-10 (dominant family)",
+  "SIL-12 (secondary)",
+  "SIL-07 (secondary)",
+  "SIL-01 (secondary)"
+ ],
+ "conversion_centre": "NanoVerify \u2014 CREATED-RUN: the designed surface of CATEGORY-D.md entry 18 (verification of completed operations against their specifications \u2014 done, checked against what was ordered: spec_seal seals the specification before execution (verify-before-consume); done_compare reads done against spec line by line, each line held / strained / failed; argument_check reads a launch's arguments back against the brief before it runs; close_refuse refuses to close an operation whose done cannot be compared because no spec was sealed. A fixture done-record planted one line off its spec returns that line failed and no other.) \u2014 created in field form at the design-battery label. The reference side is a plain reference implementation of that designed surface. Pass-through: quantities enter WaveScalar/ResidentArray and are read back; counts and totals are ResidentArray sums; every judgement is a WaveScalar cmp/flag read-back or a FieldClock compare of FieldClock readings (SIL-01), never a side counter; hashes, where the design binds by hash, go through the SIL-10 digest road. Replaced: plain value arrays by holographic address space computation (ResidentArray); scalars by resonance computation (WaveScalar); judgements by field computation; host hashing by the SIL-10 serialization/hash road. Dependencies named as the design names them: NanoLedger, NanoSelfVerification, NanoValidation (the measured-delta face); NanoAssemblyAudit (Cat. B) and NanoBlueprint (Cat. B) on the assembler side.",
+ "diff_summary": "In place of plain sums, extrema, comparisons and host hashing over the designed-surface quantities: ResidentArray sums, WaveScalar read-backs, WaveScalar cmp judgements, SIL-10 road digests where the design binds by hash, and FieldClock stamps compared as FieldClock readings. Battery is the design battery (CATEGORY-D.md entry 18, part 6) on both sides \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design battery \u2014 the battery is the design battery of CATEGORY-D.md for this library (part 6 of its entry), at the label stated there, not an upstream suite.",
+  "Dependencies named as the design names them: NanoLedger, NanoSelfVerification, NanoValidation (the measured-delta face); NanoAssemblyAudit (Cat. B) and NanoBlueprint (Cat. B) on the assembler side \u2014 sibling libraries not yet built stand named here; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "Quantities are integer-valued quantities (coherence readings in ten-thousandths where a gate applies, gate 5618 = 0.5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label \u2014 NanoVerify created surface in field form, design battery (CATEGORY-D.md entry 18 part 6) on both sides; capture byte-identical; joint check PASS. Never upgraded past that label."
+}

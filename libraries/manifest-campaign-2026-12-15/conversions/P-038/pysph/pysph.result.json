@@ -1,0 +1,129 @@
+{
+  "library": "pysph",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-038/pysph/upstream",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-038/pysph/converted",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/pysph/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/pysph/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "pysphfield/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "bd369156c37a6974f08d851c72c3061bbf14b01ab65f854370e0bf0a186de62c",
+        "converted_sha256": "51a4d359a6f9ca97e2487b95fca649108206d2b267b84b4ddf600c5a8ef10642"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_pysph_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 4,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_pysph_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 4,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "pysph-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 215,
+        "sha256": "c8ee790b02ae6f9996e8dd7940b7197c24d37fb0579c28cdf80b0e156f1a4134",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 215,
+        "sha256": "c8ee790b02ae6f9996e8dd7940b7197c24d37fb0579c28cdf80b0e156f1a4134",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-038/pysph/converted",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-038/pysph/upstream"
+  ]
+}

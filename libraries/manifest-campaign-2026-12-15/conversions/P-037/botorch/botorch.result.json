@@ -1,0 +1,129 @@
+{
+  "library": "botorch",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/upstream",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/converted",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/botorch/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/botorch/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "botorchfield/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "fe006e81f9e8f601a5816d0f4b658cd28c53ce372874bc9a9e6398537073defd",
+        "converted_sha256": "4ab2f88352bb844e202858f5076f264034b838a736023a9dfba463213622fecd"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_botorch_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 8,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_botorch_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 8,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "botorch-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 73,
+        "sha256": "edc7c5471f0d77f8c26918723558f992d2186b1312f473999f0e00a127f60a87",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 73,
+        "sha256": "edc7c5471f0d77f8c26918723558f992d2186b1312f473999f0e00a127f60a87",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/converted",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/upstream"
+  ]
+}

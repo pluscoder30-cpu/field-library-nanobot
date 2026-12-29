@@ -1,0 +1,129 @@
+{
+  "library": "lammps",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/lammps/upstream",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/lammps/converted",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/lammps/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/lammps/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "lammpsfield/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "5ef31874aeca6719656fc43f156b009ee276e73a4996a5ebc3ab6528dd3eeecc",
+        "converted_sha256": "2192b723f0037bdde8b25ae00a4d4e670b126e2902ca6246d987bda7d198a426"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_lammps_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 5,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_lammps_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 5,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "lammps-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 138,
+        "sha256": "7635b8773a02832c530416a9b38d258ace0c46b1b230927726c56a849169d823",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 138,
+        "sha256": "7635b8773a02832c530416a9b38d258ace0c46b1b230927726c56a849169d823",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/lammps/converted",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/lammps/upstream"
+  ]
+}

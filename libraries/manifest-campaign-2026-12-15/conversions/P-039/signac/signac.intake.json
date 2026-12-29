@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "signac",
+    "version": "2.4.2",
+    "metadata_url": "https://pypi.org/pypi/signac/json",
+    "sdist_name": "signac-2.4.2.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/d2/4b/ddab1f8ccb3192cd7e8eeec44eef31487c788bb189bbbb302d47abc51b4c/signac-2.4.2.tar.gz",
+    "sdist_bytes": 167139,
+    "published_sha256": "d64bfb9633ae36721d626df07efc77439ead9e0bfd52d919f42b66f8f794348f",
+    "computed_sha256": "d64bfb9633ae36721d626df07efc77439ead9e0bfd52d919f42b66f8f794348f",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 23646
+  },
+  "licence": "BSD-3-Clause License (upstream); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-10 (serialisation / hash leg -> deterministic bytes and re-derived digest over read-backs alone)",
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "signac's documented data-management surface (projects, jobs from state points, job identity, find/groupby, schema detection) in field form: state-point values are seated in the form (numerics through WaveScalar, strings through their resident code form, booleans as resident flags), the canonical state point is built from read-backs alone, and the job identity is the SIL-10 digest re-derived over its deterministic bytes. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The converted surface covers the documented in-memory project/job core at its label; the upstream on-disk workspace layout stands in the fetched source in the board scratch.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-039/src/), where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

@@ -1,0 +1,39 @@
+{
+  "source": {
+    "project": "Dask",
+    "version": "2026.11.0",
+    "metadata_url": "https://github.com/dask/dask (intake P-037)",
+    "sdist_name": "dask-2026.11.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/49/6b/417e5397929c0b798bc006021d0996291d7bfc141228248b86c2cee8074f/dask-2026.11.0.tar.gz",
+    "sdist_bytes": 11627641,
+    "published_sha256": "75448e361e733aff98a57e2075a2a2398329c60eb6c567a3aa35de91970f1c7e",
+    "computed_sha256": "75448e361e733aff98a57e2075a2a2398329c60eb6c567a3aa35de91970f1c7e",
+    "match": "exact"
+  },
+  "licence": "BSD 3-Clause License (upstream, LICENSE.txt in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "XL",
+  "sil_tags": [
+    "SIL-01 (230 sample hits)",
+    "SIL-02 (833 sample hits)",
+    "SIL-03 (21 sample hits)",
+    "SIL-04 (198 sample hits)",
+    "SIL-05 (2792 sample hits)",
+    "SIL-06 (8 sample hits)",
+    "SIL-07 (13017 sample hits)",
+    "SIL-08 (268 sample hits)",
+    "SIL-09 (527 sample hits)",
+    "SIL-10 (460 sample hits)",
+    "SIL-11 (48 sample hits)",
+    "SIL-12 (1526 sample hits)"
+  ],
+  "conversion_centre": "Dask's core documented surface implemented in field form (daskfield): parallel / distributed numerical computation at its graph surface \u2014 a task graph (key -> (operation, args...)) with dependency-first execution order and cycle detection, graph evaluation, and partitioned array sums. The graph's dependency rows and the computed values stand in ResidentArrays (SIL-07) and the order is judged from the resident readback; numeric results and partition sums are WaveScalars (SIL-12) at their readback; scheduling judgements stand on the FieldClock leg (SIL-01) where a timing judgement is made, never a side counter. Worker processes and network endpoints stand outside as guest contracts (SIL-09).",
+  "diff_summary": "In place of plain dicts and lists: resident dependency rows and value rows, order and results read from the readback, waveform scalars. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "Guest contracts, named: worker processes and network endpoints a real Dask deployment binds to stand outside as guest contracts (SIL-09) and are not claimed converted; this conversion is the task-graph, ordering, evaluation and partitioning surface."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the Dask task-graph / partitioned-computation surface, documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Workers and endpoints stand as guest contracts, named above. Never upgraded past that label."
+}

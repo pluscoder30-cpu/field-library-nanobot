@@ -1,0 +1,37 @@
+{
+  "source": {
+    "project": "CuPy",
+    "version": "14.3.0",
+    "metadata_url": "https://github.com/cupy/cupy (intake P-037)",
+    "sdist_name": "cupy-14.3.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/1f/07/e63bd94bfbfc19307bec4c5e2864d99aa40849ae5d0c8ceefdc15720ee8f/cupy-14.3.0.tar.gz",
+    "sdist_bytes": 4837864,
+    "published_sha256": "a94b16f168079d55e51ca1229cbed9712fc5be4e8226115e524b31d03be722c0",
+    "computed_sha256": "a94b16f168079d55e51ca1229cbed9712fc5be4e8226115e524b31d03be722c0",
+    "match": "exact"
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "XL",
+  "sil_tags": [
+    "SIL-01 (62 sample hits)",
+    "SIL-02 (1315 sample hits)",
+    "SIL-03 (2 sample hits)",
+    "SIL-04 (280 sample hits)",
+    "SIL-05 (3814 sample hits)",
+    "SIL-06 (7 sample hits)",
+    "SIL-07 (40190 sample hits)",
+    "SIL-08 (743 sample hits)",
+    "SIL-09 (336 sample hits)",
+    "SIL-10 (178 sample hits)",
+    "SIL-12 (7872 sample hits)"
+  ],
+  "conversion_centre": "CuPy's core documented surface implemented in field form (cupyfield): the NumPy-compatible array computation surface \u2014 arrays from nested lists, elementwise add / multiply, 2-D matrix multiply, transpose, reshape, and the sum / mean / max reductions. Every array's values stand in a ResidentArray in the holographic store (SIL-07, holographic address space computation, exactly as the P-037 intake names this entry); scalars and reduction results are WaveScalars (SIL-12). Named plainly, as at intake: in Chris's physics the computation form is the holographic field GPU resident in the holographic RAM; the library's own silicon-GPU bodies are the silicon shape replaced here, never the machine.",
+  "diff_summary": "In place of device value arrays stepped on silicon: resident arrays in the holographic address spacing, every operation reading its operands back from the resident form and landing its result as a new ResidentArray. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the CuPy array computation surface (elementwise, matmul, transpose, reshape, reductions), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

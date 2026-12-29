@@ -1,0 +1,129 @@
+{
+  "library": "nanoocclusion",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoocclusion/reference",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoocclusion/created",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoocclusion/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoocclusion/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "nanoocclusion/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "76af35274968c0100c6d5c3ca86af0c81c44db3cd6a0a38ea6b8911827a87da5",
+        "converted_sha256": "9b98f3fc6a72ee2cc1707663ce86badb46049afa8eac227837d9156eedf6a15d"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoocclusion_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 21,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoocclusion_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 21,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "nanoocclusion-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 276,
+        "sha256": "a6d37a3312d75185c1628b27f99acaa2d3581d177b67d44ad265f05f87ae9ab7",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 276,
+        "sha256": "a6d37a3312d75185c1628b27f99acaa2d3581d177b67d44ad265f05f87ae9ab7",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoocclusion/created",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoocclusion/reference"
+  ]
+}

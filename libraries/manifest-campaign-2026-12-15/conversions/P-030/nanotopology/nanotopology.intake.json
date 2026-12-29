@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "NanoTopology",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source: /home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-B.md, Category B entry 3 (NanoTopology) \u2014 design source, no archive",
+  "sdist_name": "design source, no archive",
+  "sdist_url": "/home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-B.md (Category B entry 3) \u2014 design source, no archive",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive \u2014 no digest published)",
+  "computed_sha256": "design source, no archive \u2014 no archive digest computed; the design file stands as the source",
+  "match": "design source, no archive \u2014 the CATEGORY-B.md design entry is the source of record, stated plainly"
+ },
+ "licence": "Created for Chris Ayotte's NanoCore (Category B design, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-12 (dominant family)",
+  "SIL-07 (secondary)",
+  "SIL-01 (secondary)",
+  "SIL-10 (secondary)"
+ ],
+ "conversion_centre": "NanoTopology \u2014 CREATED-RUN: the designed surface of CATEGORY-B.md entry 3 \u2014 topo_form/topo_seal as the carrier form through the SIL-10 road fed the reference's own raw byte form; topo_neighbours and topo_path as ResidentArray read-back sums; topo_join/topo_cut as read-back arithmetic, cut refused by WaveScalar cmp read-backs when the part exceeds the whole or is negative, so a cut/join pair returns the original exactly; topo_join_checked refuses by name an edge that would spend the carrier below the gate at 0.5618, judged by WaveScalar cmp over the read-back; topo_invariant_view hands the ResidentArray read-back sum to NanoInvariant; FieldClock ordering compares FieldClock readings (SIL-01). Replaced: plain value arrays by holographic address space computation (ResidentArray, SIL-07); scalars by resonance computation (WaveScalar, SIL-12); host-clock judgements by field computation (FieldClock, SIL-01); seals by the SIL-10 road. Dependencies named as the design names them: NanoState, NanoGeometry (C), NanoAssemblyGraph.",
+ "diff_summary": "In place of plain sums, extrema, comparisons, hashing and a stored-timestamp clock over the designed-surface quantities: ResidentArray sums, WaveScalar read-backs, WaveScalar cmp judgements at the 0.5618 gate, SIL-10 road seals fed the reference's raw byte forms, and FieldClock stamps compared as FieldClock readings. Battery is the design battery (CATEGORY-B.md entry 3, part 6) on both sides, implemented as the surface tests named in the record \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design battery \u2014 the battery is the design battery of CATEGORY-B.md for this library (part 6 of its entry), at the label stated there, not an upstream suite.",
+  "Dependencies named as the design names them: NanoState, NanoGeometry (C), NanoAssemblyGraph \u2014 sibling libraries not yet built stand named here; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "Quantities are integer-valued quantities (coherence readings in ten-thousandths, gate 5618 = 0.5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label \u2014 NanoTopology created surface in field form, design battery (CATEGORY-B.md entry 3 part 6) on both sides; capture byte-identical; joint check PASS. Never upgraded past that label."
+}

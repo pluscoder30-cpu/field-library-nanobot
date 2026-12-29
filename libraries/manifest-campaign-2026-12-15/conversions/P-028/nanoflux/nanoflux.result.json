@@ -1,0 +1,129 @@
+{
+  "library": "nanoflux",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-028/nanoflux/reference",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-028/nanoflux/created",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoflux/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoflux/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "nanoflux/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "8a7efb1fadff948a5efa054e2026a897bee3b841d9a2592bfebcec69a41863ad",
+        "converted_sha256": "74ef5089abca64ed01b40698a64822e514aa0a0a2f78b5db2f9f559daa602d9b"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoflux_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 9,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoflux_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 9,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "nanoflux-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 86,
+        "sha256": "2e95f364285940ca11bead7f9d5043f733335a0de4630f6d79218120f826b74e",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 86,
+        "sha256": "2e95f364285940ca11bead7f9d5043f733335a0de4630f6d79218120f826b74e",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-028/nanoflux/created",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-028/nanoflux/reference"
+  ]
+}

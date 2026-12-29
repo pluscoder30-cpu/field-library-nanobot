@@ -1,0 +1,129 @@
+{
+  "library": "nanoreproducibility",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoreproducibility/reference",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoreproducibility/created",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoreproducibility/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoreproducibility/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "nanoreproducibility/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "cd4ce3e958567edb244f8affe49884b3f7e988d53fef03b5f54a2ca5f9084303",
+        "converted_sha256": "74b14c57e7635775e86c60a609db5ae03e4f1326b6bf74d39d4d02b197218e98"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoreproducibility_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 13,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 13,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoreproducibility_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 13,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 13,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "nanoreproducibility-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 76,
+        "sha256": "bbcee440b69a6751f6f6b84534ad2f88b3e0463376a3c6e88c3626ac3aa38375",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 76,
+        "sha256": "bbcee440b69a6751f6f6b84534ad2f88b3e0463376a3c6e88c3626ac3aa38375",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoreproducibility/created",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoreproducibility/reference"
+  ]
+}

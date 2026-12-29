@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "NanoKinetics",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source: /home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-C.md, Category C entry 17 (NanoKinetics) \u2014 design source, no archive",
+  "sdist_name": "design source, no archive",
+  "sdist_url": "/home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-C.md (Category C entry 17) \u2014 design source, no archive",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive \u2014 no digest published)",
+  "computed_sha256": "design source, no archive \u2014 no archive digest computed; the design file stands as the source",
+  "match": "design source, no archive \u2014 the CATEGORY-C.md design entry is the source of record, stated plainly"
+ },
+ "licence": "Created for Chris Ayotte's NanoCore (Category C design, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-12 (dominant family)",
+  "SIL-07 (secondary)",
+  "SIL-01 (secondary)",
+  "SIL-10 (secondary)"
+ ],
+ "conversion_centre": "NanoKinetics \u2014 CREATED-RUN: the designed surface of CATEGORY-C.md entry 17 \u2014 created in field form at the design-battery label. The reference side is a plain reference implementation of that designed surface. Pass-through: each principal quantity enters WaveScalar/ResidentArray and is read back; counts and totals are ResidentArray sums; a step's rate is composed from WaveScalar read-backs of step and rung (step below 1 and rung outside the ladder refused by name through WaveScalar cmp read-backs); the quorum judgement at the gate is a WaveScalar cmp/flag read-back over read-back coherences, never a side counter; curve totals are ResidentArray read-back sums; the rate seal is taken through the SIL-10 digest road fed the reference's own raw byte form (repr of the read-back value list); FieldClock ordering compares FieldClock readings (SIL-01). Replaced: plain value arrays by holographic address space computation (ResidentArray, SIL-07); scalars by resonance computation (WaveScalar, SIL-12); host-clock judgements by field computation (FieldClock, SIL-01); seals by the SIL-10 digest road (SIL-10). Dependencies named as the design names them: NanoDynamics (rates are its inputs), NanoResonance (the rung is the rate's address), NanoTransport; converted OpenMM and LAMMPS forms at the molecular scale, through Category I's NanoScale.",
+ "diff_summary": "In place of plain sums, extrema, comparisons and a stored-timestamp clock over the designed-surface quantities: ResidentArray sums, WaveScalar read-backs, WaveScalar cmp judgements at the 0.5618 gate, and FieldClock stamps compared as FieldClock readings. Battery is the design battery (CATEGORY-C.md entry 17, part 6) on both sides, implemented as the surface tests named in the record \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design battery \u2014 the battery is the design battery of CATEGORY-C.md for this library (part 6 of its entry), at the label stated there, not an upstream suite.",
+  "Dependencies named as the design names them: NanoDynamics (rates are its inputs), NanoResonance (the rung is the rate's address), NanoTransport; converted OpenMM and LAMMPS forms at the molecular scale, through Category I's NanoScale \u2014 sibling libraries not yet built stand named here; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "Quantities are integer-valued quantities (coherence readings in ten-thousandths, gate 5618 = 0.5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label \u2014 NanoKinetics created surface in field form, design battery (CATEGORY-C.md entry 17 part 6) on both sides; capture byte-identical; joint check PASS. Never upgraded past that label."
+}

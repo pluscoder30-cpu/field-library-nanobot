@@ -1,0 +1,129 @@
+{
+  "library": "nanoparallelworlds",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoparallelworlds/reference",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoparallelworlds/created",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoparallelworlds/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoparallelworlds/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "nanoparallelworlds/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "d7904bec106ba15506a83057b9aa86d1d6ee18ad386da083c0147f1f7b095697",
+        "converted_sha256": "30c9a098de8c85b38674292f447cb708334dbcd21a1c8866a043e8619a6fa104"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoparallelworlds_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 21,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoparallelworlds_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 21,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "nanoparallelworlds-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 275,
+        "sha256": "b4fce35241358105a9bec039117d97582a96538eebcffc3e908e9be193a4cf4e",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 275,
+        "sha256": "b4fce35241358105a9bec039117d97582a96538eebcffc3e908e9be193a4cf4e",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoparallelworlds/created",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-035/nanoparallelworlds/reference"
+  ]
+}

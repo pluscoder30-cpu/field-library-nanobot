@@ -1,0 +1,129 @@
+{
+  "library": "nanoexperimentplanner",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoexperimentplanner/reference",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoexperimentplanner/created",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoexperimentplanner/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nanoexperimentplanner/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "nanoexperimentplanner/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "1f2938c670e1c6fe42373ba2bb7777535728a23feafb26874656f84dd53a9e23",
+        "converted_sha256": "d0595c0a1e3b12b65bc02b58051bb92ad793ce7df8543a30c9d4c73041604306"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoexperimentplanner_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 7,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nanoexperimentplanner_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 7,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "nanoexperimentplanner-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 209,
+        "sha256": "339dda635564b476cf5da923098792262947eec6d0c1f461359b2648b7b1011e",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 209,
+        "sha256": "339dda635564b476cf5da923098792262947eec6d0c1f461359b2648b7b1011e",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoexperimentplanner/created",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoexperimentplanner/reference"
+  ]
+}

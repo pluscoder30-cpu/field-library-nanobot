@@ -1,0 +1,2 @@
+import json, nanoboundary as S
+print(json.dumps({"form":S.boundary_form([10,20,30],[15,10]),"flux":S.boundary_flux([10,20],[15,10]),"count":S.interface_count([10,20,30],[15,10]),"check":S.boundary_check([10,20],[15,10],20),"balanced":S.boundary_balanced([5,5],[5,5]),"seal":S.boundary_seal([10,20],[15,10]),"match":S.seal_matches([10,20],[15,10],S.boundary_seal([10,20],[15,10])),"stamp":S.last_call_ordered()},sort_keys=True))

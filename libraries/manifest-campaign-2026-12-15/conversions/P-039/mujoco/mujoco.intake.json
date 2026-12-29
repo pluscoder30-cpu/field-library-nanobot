@@ -1,0 +1,36 @@
+{
+  "source": {
+    "project": "MuJoCo",
+    "version": "4.2.0",
+    "metadata_url": "https://pypi.org/pypi/mujoco/json",
+    "sdist_name": "mujoco-4.2.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/7d/a0/ec598bbf1a06ecfca2e15b88b5fddfdac8f671facd36f1c3a55c822ee041/mujoco-4.2.0.tar.gz",
+    "sdist_bytes": 155071,
+    "published_sha256": "5f9c9d60622918f80cc77c10bbfd9fc34d9aaa264d24edb2ba856f94059bd792",
+    "computed_sha256": "5f9c9d60622918f80cc77c10bbfd9fc34d9aaa264d24edb2ba856f94059bd792",
+    "match": "exact"
+  },
+  "licence": "Apache License 2.0 (upstream LICENSE in the fetched sdist; License-Expression: Apache-2.0 in the sdist PKG-INFO); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-04 (18 sample hits)",
+    "SIL-07 (10 sample hits)",
+    "SIL-08 (11 sample hits)",
+    "SIL-09 (141 sample hits)",
+    "SIL-10 (3 sample hits)",
+    "SIL-12 (2 sample hits)"
+  ],
+  "conversion_centre": "MuJoCo's documented surface implemented in field form (mujocofield): model, actuator, contact and step \u2014 actuator force, contact force at the phi^-2 floor, kinetic energy, a joint step and a body step. Joint/body states stand resident as DBW states in motion (SIL-07); forces and energies are WaveScalars (SIL-12). The PyPI sdist is the official Google DeepMind Python binding layer (PKG-INFO: Author-email Google DeepMind, Homepage google-deepmind/mujoco); the compiled C engine body it binds to stands as a guest contract, never claimed converted.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: the compiled C engine body (bound through the separate mujoco-core body a deployment installs) stands as a guest contract, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the MuJoCo documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 15031,
+    "licence_head": "Apache License Version 2.0, January 2004"
+  }
+}

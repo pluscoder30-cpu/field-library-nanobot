@@ -1,0 +1,80 @@
+{
+ "name": "nanoboundary",
+ "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-030/nanoboundary/reference",
+ "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-030/nanoboundary/created",
+ "converted_surface": [
+  "nanoboundary"
+ ],
+ "suite": {
+  "parser": "pytest",
+  "mode": "per_file",
+  "test_root": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-030/nanoboundary/tests",
+  "test_files": [
+   "test_nanoboundary_surface.py"
+  ],
+  "timeout_seconds": 600,
+  "upstream": {
+   "cwd": "{upstream}",
+   "env": {
+    "PYTHONPATH": "{upstream}"
+   },
+   "command": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "--capture=no",
+    "-q",
+    "{testfile}"
+   ]
+  },
+  "converted": {
+   "cwd": "{converted}",
+   "env": {
+    "PYTHONPATH": "{converted}"
+   },
+   "command": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "--capture=no",
+    "-q",
+    "{testfile}"
+   ]
+  }
+ },
+ "captures": [
+  {
+   "name": "nanoboundary-behaviour",
+   "mode": "stdout",
+   "timeout_seconds": 120,
+   "upstream": {
+    "cwd": "{upstream}",
+    "env": {
+     "PYTHONPATH": "{upstream}"
+    },
+    "command": [
+     "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+     "{config_dir}/capture.py"
+    ]
+   },
+   "converted": {
+    "cwd": "{converted}",
+    "env": {
+     "PYTHONPATH": "{converted}"
+    },
+    "command": [
+     "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+     "{config_dir}/capture.py"
+    ]
+   }
+  }
+ ],
+ "landings": [
+  "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-030/nanoboundary/created",
+  "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-030/nanoboundary/reference"
+ ]
+}

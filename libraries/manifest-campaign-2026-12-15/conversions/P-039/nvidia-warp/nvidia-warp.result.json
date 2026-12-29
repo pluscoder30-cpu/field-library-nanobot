@@ -1,0 +1,129 @@
+{
+  "library": "nvidia-warp",
+  "harness": "board-000/harness.py",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/nvidia-warp/upstream",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/nvidia-warp/converted",
+  "campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nvidia-warp/tmp",
+  "standing_settings": {
+    "proxy_environment_stripped": true,
+    "scratch_under_campaign_tmpdir": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/scratch/nvidia-warp/tmp",
+    "per_file_suite_execution": "per_file",
+    "python_dont_write_bytecode": true
+  },
+  "identity": {
+    "files_compared": 1,
+    "identical": 0,
+    "different": 1,
+    "converted_only": 0,
+    "files": [
+      {
+        "file": "warpfield/__init__.py",
+        "verdict": "different",
+        "upstream_sha256": "55868acbca18f718e7029d1be1886548c6566d2a7d2a3833252c1e0ebc4d4293",
+        "converted_sha256": "1b0f7d310589ab8d349b77237a3f1b9eb24fc008bc3a5cb8f0ec60a632ba932e"
+      }
+    ]
+  },
+  "suite": {
+    "upstream": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nvidia_warp_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 5,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    },
+    "converted": {
+      "execution": "per_file",
+      "per_file": [
+        {
+          "file": "test_nvidia_warp_surface.py",
+          "returncode": 0,
+          "timed_out": false,
+          "counts": {
+            "passed": 5,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "subtests_passed": 0,
+          "named_failures": [],
+          "parsed": true
+        }
+      ],
+      "counts": {
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "subtests_passed": 0,
+      "named_failures": []
+    }
+  },
+  "captures": [
+    {
+      "name": "nvidia-warp-behaviour",
+      "mode": "stdout",
+      "upstream": {
+        "bytes": 56,
+        "sha256": "9382377d6543bbf1ff9cf1b11b88b6c61234485c912574a390d4ee9bd3d12e5d",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "converted": {
+        "bytes": 56,
+        "sha256": "9382377d6543bbf1ff9cf1b11b88b6c61234485c912574a390d4ee9bd3d12e5d",
+        "returncode": 0,
+        "timed_out": false,
+        "file_missing": false,
+        "stderr_tail": ""
+      },
+      "identical": true
+    }
+  ],
+  "joint_check": {
+    "verdict": "PASS",
+    "reasons": [],
+    "suite_counts_equal": true,
+    "captures_all_identical": true,
+    "named_failures_at_full_strength": []
+  },
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/nvidia-warp/converted",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-039/nvidia-warp/upstream"
+  ]
+}

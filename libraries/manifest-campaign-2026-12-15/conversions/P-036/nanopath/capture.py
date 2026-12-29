@@ -1,0 +1,2 @@
+import json, nanopath as S
+print(json.dumps({"total":S.path_total([5,10]),"mean":S.path_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.path_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.path_floor_div(-7,2),"seal":S.path_seal([5,10]),"pair":S.path_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"gap":S.path_gap(5,9),"blocked":S.path_first_blocked([100,5618,5619],5618),"steps":S.path_step_total([1,2,3])},sort_keys=True))

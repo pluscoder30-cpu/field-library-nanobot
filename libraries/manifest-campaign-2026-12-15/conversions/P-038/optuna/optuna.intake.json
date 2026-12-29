@@ -1,0 +1,35 @@
+{
+  "source": {
+    "project": "Optuna",
+    "version": "5.1.0",
+    "metadata_url": "https://github.com/optuna/optuna (intake P-038)",
+    "sdist_name": "optuna-5.1.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/80/f5/f1fd6532a5453131cf441837106185188184795819424dee183f1e268abc/optuna-5.1.0.tar.gz",
+    "sdist_bytes": 512428,
+    "published_sha256": "6a4eed79680fdb4f0a70e9a9a59530ae8e9e976db1362e4660de1fdd89434e67",
+    "computed_sha256": "6a4eed79680fdb4f0a70e9a9a59530ae8e9e976db1362e4660de1fdd89434e67",
+    "match": "exact"
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "XL",
+  "sil_tags": [
+    "SIL-02 (26 sample hits)",
+    "SIL-03 (5 sample hits)",
+    "SIL-04 (20 sample hits)",
+    "SIL-05 (19 sample hits)",
+    "SIL-07 (559 sample hits)",
+    "SIL-08 (6 sample hits)",
+    "SIL-09 (42 sample hits)",
+    "SIL-10 (48 sample hits)",
+    "SIL-12 (235 sample hits)"
+  ],
+  "conversion_centre": "Optuna's core documented surface implemented in field form (optunafield): hyperparameter optimisation \u2014 suggestions are drawn from the phi-walk stream (PhiWalkRNG, SIL-05: the seed becomes a field address and each suggestion is read off the walk); trial objective values stand as WaveScalars and the best-trial and median-pruner judgements are decided over the WaveScalar readbacks (SIL-12); each trial is stamped with a FieldClock reading and ordering judgements compare readings actually read (SIL-01).",
+  "diff_summary": "In place of a plain seeded RNG, float trial values and a plain minimum: a phi-walk suggestion stream addressed by the seed, waveform-carried objective values, and judgements decided over readbacks and FieldClock readings. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: outside storage backends (databases) and dashboards a deployment binds to are named guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the Optuna study surface (suggest_float, enqueue/tell, best_trial, median pruner), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

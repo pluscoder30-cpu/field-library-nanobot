@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "jobflow",
+  "version": "0.4.0",
+  "metadata_url": "https://pypi.org/pypi/jobflow/json",
+  "sdist_name": "jobflow-0.4.0.tar.gz",
+  "sdist_url": "https://files.pythonhosted.org/packages/3b/85/63b93422b5297d5aa8e0f7abce112c9feaec6f8b78748e73d21659e189e8/jobflow-0.4.0.tar.gz",
+  "sdist_bytes": 58895,
+  "published_sha256": "fc7c7318f9d5525b857e1671e3275e7eb1a0dd6ec93727706b16449736aa6d40",
+  "computed_sha256": "fc7c7318f9d5525b857e1671e3275e7eb1a0dd6ec93727706b16449736aa6d40",
+  "match": "exact",
+  "route": "PyPI sdist",
+  "measured_lines": 6526
+ },
+ "licence": "BSD-style licence as found in the fetched tree (LICENSE, Regents of the University of California / LBNL); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-12 (carried quantities -> WaveScalar)",
+  "SIL-07 (job input sets -> ResidentArray)",
+  "SIL-01 (ordering judgements stamped by FieldClock, never a side counter)"
+ ],
+ "conversion_centre": "jobflow's workflow construction and execution surface in field form: job/flow definitions carry FieldClock stamps (SIL-01) and ordering runs as the topological judgement over the definitions; carried quantities are WaveScalar read-backs (SIL-12) and each job's input set passes through a ResidentArray (SIL-07). Replaced: plain carried values by resonance computation (WaveScalar); input lists by holographic address space computation (ResidentArray). Outside stores/executors a flow binds to stand as guest contracts, named in the record, never claimed converted. Source measured at diagnosis: 58895 bytes, 6526 lines by the fetch script's extension count. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side and the converted side run the same documented-surface battery; where the static side carries plain values, the converted side carries the same quantities through WaveScalar/ResidentArray read-backs - the difference the battery shows is in the per-file identity and the form of the quantities, and what the static hid is that its plain values never passed through any form at all.",
+ "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+ "standing_limits": [
+  "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+  "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+  "The fetched archive stands in the board scratch (board-000/intake/scratch/P-037/src/), with a fresh extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form (relocated there in the 2026-12-23 Group B repair)."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

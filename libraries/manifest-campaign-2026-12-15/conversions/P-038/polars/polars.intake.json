@@ -1,0 +1,32 @@
+{
+  "source": {
+    "project": "polars",
+    "version": "2.2.0",
+    "metadata_url": "https://pypi.org/pypi/polars/json",
+    "sdist_name": "polars-2.2.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/83/a3/69b118378276da546b6721b6b41a35c5a3de87f39c75779e4ef289f1aa56/polars-2.2.0.tar.gz",
+    "sdist_bytes": 925113,
+    "published_sha256": "fce26202b9b6c3b6f4139dccef29ed46303d9461d30d9dab9965cc552e44c8b1",
+    "computed_sha256": "fce26202b9b6c3b6f4139dccef29ed46303d9461d30d9dab9965cc552e44c8b1",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 135823
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "Polars' dataframe processing surface in field form: columns are ResidentArrays resident in the holographic store (SIL-07, holographic address space computation - the intake's named road for this entry); every Frame operation reads its columns back from the form, computes over the read-backs, and lands results as new ResidentArrays; aggregate scalars are WaveScalars (SIL-12). The upstream library's native/Rust silicon body is the shape replaced here, per the Replacement Rule - it is never the machine. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The surface converted is the documented core dataframe surface (frame, select, filter, sort, aggregates, group mean); the upstream Rust body stands in the fetched source in the board scratch as the replaced silicon shape.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

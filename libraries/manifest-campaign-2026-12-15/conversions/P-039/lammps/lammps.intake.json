@@ -1,0 +1,38 @@
+{
+  "source": {
+    "project": "LAMMPS",
+    "version": "stable_30Sep2026_update2",
+    "metadata_url": "https://github.com/lammps/lammps/archive/refs/tags/stable_30Sep2026_update2.tar.gz",
+    "sdist_name": "lammps-stable_30Sep2026_update2.tar.gz",
+    "sdist_url": "https://github.com/lammps/lammps/archive/refs/tags/stable_30Sep2026_update2.tar.gz",
+    "sdist_bytes": 178992894,
+    "published_sha256": "none published for this route \u2014 computed digest carried",
+    "computed_sha256": "d8f3d903cc56bc2a92d54d7726b66208d942e9ba45986f3e2ecfcc3638ad1867",
+    "match": "no published digest \u2014 computed digest carried"
+  },
+  "licence": "GNU General Public License v2 (upstream, in the fetched source); the work stands under Chris's Dual License.",
+  "tier": "XL",
+  "sil_tags": [
+    "SIL-02 (8 sample hits)",
+    "SIL-05 (6 sample hits)",
+    "SIL-07 (38 sample hits)",
+    "SIL-08 (1 sample hits)",
+    "SIL-09 (19 sample hits)",
+    "SIL-10 (15 sample hits)",
+    "SIL-11 (4 sample hits)",
+    "SIL-12 (185 sample hits)"
+  ],
+  "conversion_centre": "LAMMPS's documented surface implemented in field form (lammpsfield): large-scale particle / molecular dynamics \u2014 Lennard-Jones pair energy and forces, total energy and a velocity-Verlet step. Particle positions stand resident (SIL-07); energies are WaveScalars (SIL-12). The compiled body stands as a guest contract, never claimed converted. NOTE on fetching: the PyPI name `lammps` is an unofficial wheel wrapper (njzjz/lammps-wheel, 18,212 bytes) \u2014 a namesquat-class mismatch against the intake record \u2014 so the official GitHub release tarball of lammps/lammps was fetched instead and stands in the scratch.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: the compiled LAMMPS body and MPI bodies a deployment binds to stand as guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the LAMMPS documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 1830981,
+    "licence_head": "GNU GENERAL PUBLIC LICENSE  Version 2, June 1991  Copyright (C) 1989, 1991 Free Software Foundation, Inc.   51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA  Everyone is permitted to copy "
+  }
+}

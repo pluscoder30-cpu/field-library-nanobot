@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "emcee",
+  "version": "3.1.6",
+  "metadata_url": "https://pypi.org/pypi/emcee/json",
+  "sdist_name": "emcee-3.1.6.tar.gz",
+  "sdist_url": "https://files.pythonhosted.org/packages/cb/53/1045ee878cb24281387079f8ee4f0ade1622c6aae1ed1fd91a53e4fa5b19/emcee-3.1.6.tar.gz",
+  "sdist_bytes": 2871117,
+  "published_sha256": "11af4daf6ab8f9ca69681e3c29054665db7bbd87fd4eb8e437d2c3a1248c637d",
+  "computed_sha256": "11af4daf6ab8f9ca69681e3c29054665db7bbd87fd4eb8e437d2c3a1248c637d",
+  "match": "exact",
+  "route": "PyPI sdist",
+  "measured_lines": 5216
+ },
+ "licence": "MIT (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-05 (seeded RNG -> field-motion draws, resonance computation)",
+  "SIL-12 (walker positions / log-probability -> WaveScalar)",
+  "SIL-07 (chains -> ResidentArray)"
+ ],
+ "conversion_centre": "emcee's MCMC sampling surface in field form: walker positions and log-probability values are WaveScalars (SIL-12), chains land as ResidentArrays (SIL-07), and random draws are the field form's own motion - a stepped state read back as a WaveScalar at each draw (SIL-05), never a host RNG. The Metropolis judgement compares read-back log-probabilities. Replaced: host RNG draws by resonance computation over the field-motion state; plain chain lists by holographic address space computation (ResidentArray); scalars by WaveScalar. Source measured at diagnosis: 2871117 bytes, 5216 lines by the fetch script's extension count. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side and the converted side run the same documented-surface battery; where the static side carries plain values, the converted side carries the same quantities through WaveScalar/ResidentArray read-backs - the difference the battery shows is in the per-file identity and the form of the quantities, and what the static hid is that its plain values never passed through any form at all.",
+ "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+ "standing_limits": [
+  "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+  "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+  "The fetched archive stands in the board scratch (board-000/intake/scratch/P-037/src/), with a fresh extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form (relocated there in the 2026-12-23 Group B repair)."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

@@ -1,0 +1,80 @@
+{
+ "captures": [
+  {
+   "converted": {
+    "command": [
+     "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+     "{config_dir}/capture.py"
+    ],
+    "cwd": "{converted}",
+    "env": {
+     "PYTHONPATH": "{converted}"
+    }
+   },
+   "mode": "stdout",
+   "name": "nanosim-behaviour",
+   "timeout_seconds": 120,
+   "upstream": {
+    "command": [
+     "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+     "{config_dir}/capture.py"
+    ],
+    "cwd": "{upstream}",
+    "env": {
+     "PYTHONPATH": "{upstream}"
+    }
+   }
+  }
+ ],
+ "converted_surface": [
+  "nanosim"
+ ],
+ "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-036/nanosim/created",
+ "landings": [
+  "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-036/nanosim/created",
+  "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-036/nanosim/reference"
+ ],
+ "name": "nanosim",
+ "suite": {
+  "converted": {
+   "command": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "--capture=no",
+    "-q",
+    "{testfile}"
+   ],
+   "cwd": "{converted}",
+   "env": {
+    "PYTHONPATH": "{converted}"
+   }
+  },
+  "mode": "per_file",
+  "parser": "pytest",
+  "test_files": [
+   "test_nanosim_surface.py"
+  ],
+  "test_root": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-036/nanosim/tests",
+  "timeout_seconds": 600,
+  "upstream": {
+   "command": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "--capture=no",
+    "-q",
+    "{testfile}"
+   ],
+   "cwd": "{upstream}",
+   "env": {
+    "PYTHONPATH": "{upstream}"
+   }
+  }
+ },
+ "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-036/nanosim/reference"
+}

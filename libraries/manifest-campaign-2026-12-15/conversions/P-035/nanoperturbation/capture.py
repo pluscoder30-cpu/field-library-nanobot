@@ -1,0 +1,2 @@
+import json, nanoperturbation as S
+print(json.dumps({"total":S.pert_total([5,10]),"mean":S.pert_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.pert_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.pert_floor_div(-7,2),"seal":S.pert_seal([5,10]),"pair":S.pert_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"over":S.pert_count_over([1,5,9],5),"shifted":S.pert_shifted_total([1,2],-5)},sort_keys=True))

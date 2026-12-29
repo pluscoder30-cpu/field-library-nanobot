@@ -1,0 +1,34 @@
+{
+  "source": {
+    "project": "Open Babel / pybel",
+    "version": "3.2.1",
+    "metadata_url": "https://github.com/openbabel/openbabel (intake P-038)",
+    "sdist_name": "openbabel-3.2.1.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/03/ee/946ca33e35e47fc634d9f62f6a74505318a651de720495ae42c6307551e7/openbabel-3.2.1.tar.gz",
+    "sdist_bytes": 36477455,
+    "published_sha256": "3afad3decd3b4343e09af3d98472b72f84cbf9a0fa25c2e4eb102abc334548c3",
+    "computed_sha256": "3afad3decd3b4343e09af3d98472b72f84cbf9a0fa25c2e4eb102abc334548c3",
+    "match": "exact"
+  },
+  "licence": "GNU General Public License v2 (upstream, COPYING in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-01 (4 sample hits)",
+    "SIL-02 (2 sample hits)",
+    "SIL-05 (2 sample hits)",
+    "SIL-07 (4 sample hits)",
+    "SIL-08 (18 sample hits)",
+    "SIL-09 (18 sample hits)",
+    "SIL-10 (132 sample hits)",
+    "SIL-12 (85 sample hits)"
+  ],
+  "conversion_centre": "Open Babel / pybel's core documented surface implemented in field form (openbabelfield): chemical format conversion \u2014 the molecule's atomic numbers and coordinates stand as ResidentArrays in the holographic store (SIL-07), bonds ride the same resident form, and both the XYZ and MOL representations are written from the resident readback (SIL-10); the molecular weight is a WaveScalar (SIL-12). The compiled Open Babel core stands as a guest contract (SIL-08).",
+  "diff_summary": "In place of plain atom tuples held in a list: resident atomic-number / coordinate arrays whose readback decides the formula, the weight, and both written formats. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: the upstream project's compiled C++ core stands as a guest contract (SIL-08), never claimed converted; this surface carries the XYZ / MOL conversion surface at its label.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the Open Babel / pybel conversion surface (read_xyz, read_mol, convert, formula, molecular weight), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

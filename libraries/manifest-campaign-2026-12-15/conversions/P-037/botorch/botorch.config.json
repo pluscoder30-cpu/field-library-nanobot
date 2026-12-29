@@ -1,0 +1,80 @@
+{
+  "name": "botorch",
+  "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/upstream",
+  "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/converted",
+  "converted_surface": [
+    "botorchfield"
+  ],
+  "suite": {
+    "parser": "pytest",
+    "mode": "per_file",
+    "test_root": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/tests",
+    "test_files": [
+      "test_botorch_surface.py"
+    ],
+    "timeout_seconds": 600,
+    "upstream": {
+      "cwd": "{upstream}",
+      "env": {
+        "PYTHONPATH": "{upstream}"
+      },
+      "command": [
+        "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "--capture=no",
+        "-q",
+        "{testfile}"
+      ]
+    },
+    "converted": {
+      "cwd": "{converted}",
+      "env": {
+        "PYTHONPATH": "{converted}"
+      },
+      "command": [
+        "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "--capture=no",
+        "-q",
+        "{testfile}"
+      ]
+    }
+  },
+  "captures": [
+    {
+      "name": "botorch-behaviour",
+      "mode": "stdout",
+      "timeout_seconds": 120,
+      "upstream": {
+        "cwd": "{upstream}",
+        "env": {
+          "PYTHONPATH": "{upstream}"
+        },
+        "command": [
+          "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+          "{config_dir}/capture.py"
+        ]
+      },
+      "converted": {
+        "cwd": "{converted}",
+        "env": {
+          "PYTHONPATH": "{converted}"
+        },
+        "command": [
+          "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+          "{config_dir}/capture.py"
+        ]
+      }
+    }
+  ],
+  "landings": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/converted",
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-037/botorch/upstream"
+  ]
+}

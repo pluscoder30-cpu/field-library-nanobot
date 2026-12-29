@@ -1,0 +1,2 @@
+import json, nanorealitycheck as S
+print(json.dumps({"meas_label":S.side_label({"channel":"instrument"}),"mislabelled":S.intake_check({"channel":"dataset","claimed":"measurement"}),"controls":S.control_run(0,0,7),"stands":S.comparison_stands({"channel":"instrument","claimed":"measurement"},{"blank":0,"marker_blank":0,"spike":7}),"no_controls":S.comparison_stands({"channel":"instrument","claimed":"measurement"},None),"pair":S.paired_reading(0,211),"stamp":S.last_call_ordered()},sort_keys=True))

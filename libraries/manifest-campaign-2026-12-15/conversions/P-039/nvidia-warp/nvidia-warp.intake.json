@@ -1,0 +1,38 @@
+{
+  "source": {
+    "project": "NVIDIA Warp",
+    "version": "1.20.1",
+    "metadata_url": "https://github.com/NVIDIA/warp/archive/refs/tags/v1.20.1.tar.gz",
+    "sdist_name": "warp-1.20.1.tar.gz",
+    "sdist_url": "https://github.com/NVIDIA/warp/archive/refs/tags/v1.20.1.tar.gz",
+    "sdist_bytes": 12081779,
+    "published_sha256": "none published for this route \u2014 computed digest carried",
+    "computed_sha256": "ae202312b2d1dd1e6ac2ebea4e82d3c1e114e66e8b600f1bde3a6d39b7b341a4",
+    "match": "no published digest \u2014 computed digest carried"
+  },
+  "licence": "Apache License 2.0 (upstream, in the fetched source); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (3 sample hits)",
+    "SIL-02 (76 sample hits)",
+    "SIL-04 (1 sample hits)",
+    "SIL-05 (14 sample hits)",
+    "SIL-07 (359 sample hits)",
+    "SIL-08 (4 sample hits)",
+    "SIL-10 (9 sample hits)",
+    "SIL-12 (229 sample hits)"
+  ],
+  "conversion_centre": "NVIDIA Warp's documented surface implemented in field form (warpfield): numerical and physics kernels \u2014 saxpy, dot, add, mul, norm. Arrays stand resident as ResidentArray (holographic address space computation, SIL-07); scalars as WaveScalar (resonance computation, SIL-12), exactly as the intake record names. The library's silicon-GPU bodies stand replaced by the field form. No PyPI sdist is published for warp-lang, so the official GitHub release tarball was fetched; no digest is published for that route \u2014 the computed digest is carried.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: compiled kernel bodies / CUDA bodies a deployment binds to stand as guest contracts, never claimed converted; the computation form here is the holographic field GPU resident in the holographic RAM.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the NVIDIA Warp documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 493831,
+    "licence_head": ""
+  }
+}

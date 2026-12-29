@@ -1,0 +1,30 @@
+{
+ "source": {
+  "project": "NanoRecovery",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source, no archive \u2014 ~/workspace/opencode-field/nanobot-library-research/CATEGORY-H.md (NanoRecovery entry)",
+  "sdist_name": "design source, no archive \u2014 CATEGORY-H.md",
+  "sdist_url": "design source, no archive \u2014 CATEGORY-H.md (NanoRecovery entry)",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive)",
+  "computed_sha256": "\u2014 (design source, no archive)",
+  "match": "design source, no archive \u2014 stated plainly"
+ },
+ "licence": "Created from Chris's design (CATEGORY-H.md, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-12 (dominant family), SIL-07 (secondary), SIL-01 (secondary), SIL-10 (secondary)"
+ ],
+ "conversion_centre": "NanoRecovery \u2014 CREATED-RUN: created to the design in CATEGORY-H.md (NanoRecovery entry, Category H \u2014 Infrastructure / NanoCore foundation): A session stopped mid-RUN restoring the subject as found, census balanced, WHY sealed [VERIFIED] at the med bed's record strength; a torn store repaired and re-verified whole before relaunch; a missed RUN entered as failed, named in the next morning report. Dependencies named as the design names them: NanoFaultTolerance, NanoWatchdog, NanoLogging (recovery reads and writes the one record), NanoResourceManager (recall is its roster act), NanoScheduler (a late fire is per the act's own terms). Pass-through: each principal quantity enters WaveScalar/ResidentArray and is read back \u2014 counts and totals are ResidentArray sums read back, extrema are WaveScalar cmp read-backs, judgements only via WaveScalar cmp/flag read-backs, ordering via FieldClock compare/elapsed comparing FieldClock readings (SIL-01), hashes via the SIL-10 road digest read back. Per-shape replacement: plain value arrays deciding results replaced by holographic address space computation (ResidentArray); plain scalars replaced by resonance computation (WaveScalar); host-clock ordering replaced by field computation (FieldClock); host hashing where a quantity is judged replaced by the SIL-10 serialization-hash road. No host time/random/math call decides a principal quantity in the created tree.",
+ "diff_summary": "In place of plain sums, extrema, equality counts, comparisons and host hashes over the designed surface: ResidentArray sums, WaveScalar read-backs, WaveScalar cmp/flag judgements, FieldClock ordering and SIL-10 digests. Battery is the design battery (part 6 of the NanoRecovery design entry) implemented as the surface battery on both sides \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design-battery \u2014 the battery is the design battery for NanoRecovery (CATEGORY-H.md part 6), at the label stated there, never upgraded.",
+  "Dependencies named as the design names them: NanoFaultTolerance, NanoWatchdog, NanoLogging (recovery reads and writes the one record), NanoResourceManager (recall is its roster act), NanoScheduler (a late fire is per the act's own terms). Where a named dependency is a sibling library, it is named in this record as the design names it; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "The created surface is the design's documented surface; no other function is claimed.",
+  "Quantities are integer-valued quantities (coherence in ten-thousandths, gate 5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label"
+}

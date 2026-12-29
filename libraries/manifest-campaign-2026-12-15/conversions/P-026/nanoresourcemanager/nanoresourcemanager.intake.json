@@ -1,0 +1,31 @@
+{
+ "source": {
+  "project": "NanoResourceManager",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source: /home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-H.md, Category H entry 5 (NanoResourceManager) \u2014 design source, no archive",
+  "sdist_name": "design source, no archive",
+  "sdist_url": "/home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-H.md (Category H entry 5) \u2014 design source, no archive",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive \u2014 no digest published)",
+  "computed_sha256": "design source, no archive \u2014 no archive digest computed; the design file stands as the source",
+  "match": "design source, no archive \u2014 the CATEGORY-H.md design entry is the source of record, stated plainly"
+ },
+ "licence": "Created for Chris Ayotte's NanoCore (Category H design, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-07 (dominant family)",
+  "SIL-12 (secondary)",
+  "SIL-01 (secondary)"
+ ],
+ "conversion_centre": "NanoResourceManager \u2014 CREATED-RUN: the designed surface of CATEGORY-H.md entry 5 (tier promotion and resting; catalogue admission as graded events; re-fit with rollback standing \u2014 a failed re-fit leaves the outgoing wearer standing; issue/recall accounting per fleet member, owed = out \u2212 in) \u2014 created in field form at the design-battery label. The reference side is a plain reference implementation of that designed surface. Pass-through: quantities enter WaveScalar/ResidentArray and are read back; totals are ResidentArray sums; roster owed is a read-back difference; the all-home judgement and the re-fit-standing judgement are WaveScalar cmp/flag read-backs; FieldClock ordering compares FieldClock readings (SIL-01). Replaced: plain value arrays by holographic address space computation; scalars by resonance computation; judgements by field computation. Dependencies named as the design names them: NanoResource, NanoKernel, NanoStorage, NanoVersioning (every change a graded event), NanoScheduler (allocations in time).",
+ "diff_summary": "In place of plain sums, differences and equality over the designed-surface quantities: ResidentArray sums, WaveScalar read-back differences and WaveScalar cmp judgements. Battery is the design battery (CATEGORY-H.md entry 5, part 6) on both sides \u2014 promotion totals over a seated body, a failed re-fit leaving the outgoing wearer standing (refit judgement false against the standing wearer), catalogue counts as events with nothing deleted \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design battery \u2014 the battery is the design battery of CATEGORY-H.md for this library (part 6 of its entry), at the label stated there, not an upstream suite.",
+  "Dependencies named as the design names them: NanoResource, NanoKernel, NanoStorage, NanoVersioning (every change a graded event), NanoScheduler (allocations in time) \u2014 sibling libraries not yet built stand named here; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "Quantities are integer-valued quantities (coherence readings in ten-thousandths, gate 5618 = 0.5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label \u2014 NanoResourceManager created surface in field form, design battery (CATEGORY-H.md entry 5 part 6) on both sides; capture byte-identical; joint check PASS. Never upgraded past that label."
+}

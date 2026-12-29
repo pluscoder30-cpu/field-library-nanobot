@@ -1,0 +1,27 @@
+{
+  "source": {
+    "project": "ArviZ",
+    "version": "1.4.0",
+    "metadata_url": "https://github.com/arviz-devs/arviz (intake P-037)",
+    "sdist_name": "arviz-1.4.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/29/0b/eb202f715c9ca99198200d3ca14df7cafb57a5c1f2b32f00491c75c5ada4/arviz-1.4.0.tar.gz",
+    "sdist_bytes": 8788,
+    "published_sha256": "f93375d0df12d859f44221b3ff619f1c8e6fc409dbadf00572993baea476b27d",
+    "computed_sha256": "f93375d0df12d859f44221b3ff619f1c8e6fc409dbadf00572993baea476b27d",
+    "match": "exact"
+  },
+  "licence": "Apache-2.0 (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "S",
+  "sil_tags": [
+    "SIL-09 (2 sample hits)"
+  ],
+  "conversion_centre": "ArviZ's core documented surface implemented in field form (arvizfield): posterior / summary statistics and inference diagnostics \u2014 pooled mean and sd, split-R-hat, effective sample size, HDI and MCSE over posterior draws. The draws stand as rows in a ResidentArray in the holographic store (SIL-07); every reported statistic is a WaveScalar (SIL-12) read back through its classical limit. Standing note at full strength: the fetched 1.4.0 sdist carries the ArviZ namespace shim only (1 Python file, 128 measured lines) \u2014 the release re-exports its statistics surface from its sibling package; the conversion centre is that documented statistics surface itself, at its label, and no shim behaviour beyond it is claimed.",
+  "diff_summary": "In place of plain Python floats and lists: resident draw rows in the holographic store, statistics computed from the resident readback and carried as waveform scalars. The battery is the documented-surface battery (8 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the ArviZ diagnostics / summary surface (mean, sd, split-R-hat, ESS, HDI, MCSE), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. The 1.4.0 namespace-shim standing is named at full strength in the conversion centre. Never upgraded past that label."
+}

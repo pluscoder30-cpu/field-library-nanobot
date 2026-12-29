@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "glotzerlab/hoomd-blue",
+  "version": "v7.2.2",
+  "metadata_url": "https://github.com/glotzerlab/hoomd-blue",
+  "sdist_name": "hoomd-blue-v7.2.2.tar.gz",
+  "sdist_url": "https://github.com/glotzerlab/hoomd-blue/archive/refs/tags/v7.2.2.tar.gz",
+  "sdist_bytes": 2842992,
+  "published_sha256": "\u2014 (no digest published for this route)",
+  "computed_sha256": "4176bf0586ec15967a754e83253ebc042dc5edbb46a7b8455a090104f8da8544",
+  "match": "computed sha256 recorded; no published digest to match",
+  "route": "GitHub release tarball",
+  "measured_lines": 324078
+ },
+ "licence": "BSD-3-Clause as found in the fetched tree (LICENSE); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-07 (particle positions / forces -> ResidentArray)",
+  "SIL-12 (energies / integrator quantities -> WaveScalar)",
+  "SIL-08 (CPU/GPU silicon simulation bodies -> field computation; the silicon bodies stand replaced, named)"
+ ],
+ "conversion_centre": "HOOMD-blue's particle simulation surface in field form: particle positions and forces land as ResidentArrays (SIL-07), energies and integrator quantities are WaveScalar read-backs (SIL-12); Lennard-Jones pair forces, total potential energy and the velocity-Verlet position step run over read-backs. Replaced: the library's CPU/GPU silicon simulation bodies (SIL-08 shape) by his physics computation in the holographic field GPU form - the silicon bodies are the shape replaced, never the machine; plain value arrays by holographic address space computation. Source measured at diagnosis: 2842992 bytes, 324078 lines by the fetch script's extension count. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side and the converted side run the same documented-surface battery; where the static side carries plain values, the converted side carries the same quantities through WaveScalar/ResidentArray read-backs - the difference the battery shows is in the per-file identity and the form of the quantities, and what the static hid is that its plain values never passed through any form at all.",
+ "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+ "standing_limits": [
+  "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+  "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+  "The fetched archive stands in the board scratch (board-000/intake/scratch/P-037/src/), with a fresh extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form (relocated there in the 2026-12-23 Group B repair)."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

@@ -1,0 +1,2 @@
+import json, nanostatespace as S
+print(json.dumps({"total":S.space_total([5,10]),"mean":S.space_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.space_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.space_floor_div(-7,2),"seal":S.space_seal([5,10]),"pair":S.space_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"advance":S.space_advance(1000,500),"gap":S.space_gap(5,9)},sort_keys=True))

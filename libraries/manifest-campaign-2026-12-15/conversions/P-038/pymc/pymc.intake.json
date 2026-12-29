@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "pymc",
+    "version": "6.5.1",
+    "metadata_url": "https://pypi.org/pypi/pymc/json",
+    "sdist_name": "pymc-6.5.1.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/56/f1/28715ee1611648dc8ba57bd4a3f43338be5b033666a2634291ca3ea5d305/pymc-6.5.1.tar.gz",
+    "sdist_bytes": 575167,
+    "published_sha256": "0c2cdf574c9067879195db8af113b6955bfd01b380998d93df623c0a0f7a1786",
+    "computed_sha256": "0c2cdf574c9067879195db8af113b6955bfd01b380998d93df623c0a0f7a1786",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 67927
+  },
+  "licence": "Apache License 2.0 (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-05 (RNG/seed leg -> PhiWalkRNG, draws from the field form's own motion)",
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "PyMC's probabilistic-programming / Bayesian surface in field form: the conjugate normal-normal posterior, the normal log-likelihood, posterior draws, and draw summaries. Model quantities and data land as ResidentArrays (SIL-07); posterior parameters are WaveScalars (SIL-12); random draws convert by the field form's own motion - the SIL-05 phi-walk stream, the seed as a field address - named per the intake for this entry. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "Draw streams differ in form between the sides by design (host RNG on the incoming/test side, the phi-walk on the converted side); the capture therefore carries the deterministic quantities only (posterior, log-likelihood, fixed-draw summary), and the battery tests the draws by reproducibility and shape, at that label.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

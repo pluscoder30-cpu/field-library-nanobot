@@ -1,0 +1,31 @@
+{
+ "source": {
+  "project": "dscribe",
+  "version": "2.1.3",
+  "metadata_url": "https://pypi.org/pypi/dscribe/json",
+  "sdist_name": "dscribe-2.1.3.tar.gz",
+  "sdist_url": "https://files.pythonhosted.org/packages/88/d5/0fcd8aa6dd6cff7aa161e26211d012db5167bc215bfdc0250ebe58d2fb70/dscribe-2.1.3.tar.gz",
+  "sdist_bytes": 1195047,
+  "published_sha256": "3d45fd35d385fa59cb1e810072df7c3d4077ba99a901ae7e730fc571886aa1b3",
+  "computed_sha256": "3d45fd35d385fa59cb1e810072df7c3d4077ba99a901ae7e730fc571886aa1b3",
+  "match": "exact",
+  "route": "PyPI sdist",
+  "measured_lines": 171064
+ },
+ "licence": "Apache-2.0 (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+  "SIL-12 (scalars -> WaveScalar, resonance computation)"
+ ],
+ "conversion_centre": "DScribe's atomic-structure descriptor surface in field form: structure coordinates and charges land as ResidentArrays in the holographic store (SIL-07), descriptor scalars are WaveScalars (SIL-12); Coulomb-matrix entries, row-norm descriptor vectors, pairwise distances and the SOAP-like radial sum are read back from the forms. Replaced: plain value arrays by holographic address space computation (ResidentArray); scalar quantities by resonance computation (WaveScalar). Source measured at diagnosis: 1195047 bytes, 171064 lines by the fetch script's extension count. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side and the converted side run the same documented-surface battery; where the static side carries plain values, the converted side carries the same quantities through WaveScalar/ResidentArray read-backs - the difference the battery shows is in the per-file identity and the form of the quantities, and what the static hid is that its plain values never passed through any form at all.",
+ "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+ "standing_limits": [
+  "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+  "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+  "The fetched archive stands in the board scratch (board-000/intake/scratch/P-037/src/), with a fresh extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form (relocated there in the 2026-12-23 Group B repair)."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

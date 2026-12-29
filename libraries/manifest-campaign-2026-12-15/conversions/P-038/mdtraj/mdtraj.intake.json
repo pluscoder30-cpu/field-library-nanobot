@@ -1,0 +1,35 @@
+{
+  "source": {
+    "project": "MDTraj",
+    "version": "1.11.2",
+    "metadata_url": "https://github.com/mdtraj/mdtraj (intake P-038)",
+    "sdist_name": "mdtraj-1.11.2.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/e3/b1/3b96824861b27ddfe437aa7b17ea15e8826baf8801907c4483a5b5f8987c/mdtraj-1.11.2.tar.gz",
+    "sdist_bytes": 2893304,
+    "published_sha256": "78e0e0063f40bfa507ea847337732d82ae4c03c973e50c4d290bae900ef4324a",
+    "computed_sha256": "78e0e0063f40bfa507ea847337732d82ae4c03c973e50c4d290bae900ef4324a",
+    "match": "exact"
+  },
+  "licence": "GNU Lesser General Public License v2.1 (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (2 sample hits)",
+    "SIL-02 (9 sample hits)",
+    "SIL-04 (4 sample hits)",
+    "SIL-05 (11 sample hits)",
+    "SIL-07 (759 sample hits)",
+    "SIL-08 (18 sample hits)",
+    "SIL-09 (64 sample hits)",
+    "SIL-10 (28 sample hits)",
+    "SIL-12 (316 sample hits)"
+  ],
+  "conversion_centre": "MDTraj's core documented surface implemented in field form (mdtrajfield): trajectory analysis \u2014 every frame's coordinates stand resident in a ResidentArray in the holographic store (SIL-07), and distances, angles, RMSD and radius of gyration are computed from the resident readback, inside the form, and carried as WaveScalars (SIL-12).",
+  "diff_summary": "In place of plain nested coordinate lists: resident frame arrays whose readback decides every analysis quantity. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: the upstream library's compiled trajectory-format readers stand as guest contracts, never claimed converted; this surface carries coordinates already in hand.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the MDTraj analysis surface (Trajectory, compute_distances, compute_angles, rmsd, compute_rg), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

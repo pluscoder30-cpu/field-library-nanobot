@@ -1,0 +1,38 @@
+{
+  "source": {
+    "project": "Biotite",
+    "version": "2.0.0",
+    "metadata_url": "https://github.com/biotite-dev/biotite (intake P-037)",
+    "sdist_name": "biotite-2.0.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/b4/92/d38007f947646f694caaa9a4176938920dee9ec601764ae3be1e8b604849/biotite-2.0.0.tar.gz",
+    "sdist_bytes": 40843411,
+    "published_sha256": "0adfb641b1b8879190c5f1e413ec2423cf6fcd7f0739ab62a8ddbca970aa753c",
+    "computed_sha256": "0adfb641b1b8879190c5f1e413ec2423cf6fcd7f0739ab62a8ddbca970aa753c",
+    "match": "exact"
+  },
+  "licence": "BSD 3-Clause License (upstream, LICENSE.rst in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "XL",
+  "sil_tags": [
+    "SIL-01 (6 sample hits)",
+    "SIL-02 (168 sample hits)",
+    "SIL-03 (2 sample hits)",
+    "SIL-04 (7 sample hits)",
+    "SIL-05 (41 sample hits)",
+    "SIL-06 (6 sample hits)",
+    "SIL-07 (5139 sample hits)",
+    "SIL-08 (18 sample hits)",
+    "SIL-09 (108 sample hits)",
+    "SIL-10 (49 sample hits)",
+    "SIL-12 (1588 sample hits)"
+  ],
+  "conversion_centre": "Biotite's core documented surface implemented in field form (biotitefield): biological sequence handling (alphabet check, complement, GC content, transcription) and structure handling (coordinate rows, centroid, pairwise distance, radius of gyration, distance-cutoff bonds). Coordinates and sequence codes stand in ResidentArrays (SIL-07); every measured quantity is a WaveScalar (SIL-12) read back through its classical limit. Biotite's compiled extension bodies stand at their label under SIL-08: this conversion is the documented Python surface at its label.",
+  "diff_summary": "In place of plain lists and floats: resident coordinate rows and sequence codes, measures computed from the resident readback and carried as waveform scalars. The battery is the documented-surface battery (8 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "Compiled extension bodies in the fetched source stand at their SIL-08 label \u2014 graded as they stand, not converted; the converted surface is the documented sequence / structure surface."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the Biotite sequence and structure surface, documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Compiled bodies stand at their SIL-08 label, named above. Never upgraded past that label."
+}

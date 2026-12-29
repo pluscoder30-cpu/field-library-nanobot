@@ -1,0 +1,36 @@
+{
+  "source": {
+    "project": "BoTorch",
+    "version": "0.18.1",
+    "metadata_url": "https://github.com/pytorch/botorch (intake P-037)",
+    "sdist_name": "botorch-0.18.1.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/af/65/ac1539542d183f5d69ded6d134c60cd77ad5d9657ff1c35e54bf140984b3/botorch-0.18.1.tar.gz",
+    "sdist_bytes": 5090211,
+    "published_sha256": "f3e444efae2622b3ad88a5efe1859583ba2cd0913761f76677a189b2fd1aee99",
+    "computed_sha256": "f3e444efae2622b3ad88a5efe1859583ba2cd0913761f76677a189b2fd1aee99",
+    "match": "exact"
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "XL",
+  "sil_tags": [
+    "SIL-01 (24 sample hits)",
+    "SIL-02 (276 sample hits)",
+    "SIL-04 (59 sample hits)",
+    "SIL-05 (225 sample hits)",
+    "SIL-07 (2048 sample hits)",
+    "SIL-08 (48 sample hits)",
+    "SIL-09 (91 sample hits)",
+    "SIL-10 (6 sample hits)",
+    "SIL-12 (1132 sample hits)"
+  ],
+  "conversion_centre": "BoTorch's core documented surface implemented in field form (botorchfield): Bayesian-optimisation acquisition functions \u2014 expected improvement, probability of improvement, upper confidence bound \u2014 over posterior mean / standard-deviation quantities, and candidate selection by maximum acquisition. Candidate quantities and acquisition values stand in ResidentArrays (SIL-07); posterior quantities, the incumbent best and every acquisition value are WaveScalars (SIL-12). The Gaussian-process model body a caller fits stands at its label as a guest contract (SIL-08).",
+  "diff_summary": "In place of plain floats and lists: resident candidate and acquisition rows, selection judged from the resident readback, waveform scalars throughout. The battery is the documented-surface battery (8 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "Guest contract, named: the Gaussian-process model body (fitting / posterior machinery a caller supplies) stands at its SIL-08 label as a guest contract \u2014 the acquisition surface over given posterior quantities is what converts."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the BoTorch acquisition / candidate-selection surface, documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. The model body stands as a guest contract, named above. Never upgraded past that label."
+}

@@ -1,0 +1,2 @@
+import json, nanosim as S
+print(json.dumps({"total":S.sim_total([5,10]),"mean":S.sim_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.sim_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.sim_floor_div(-7,2),"seal":S.sim_seal([5,10]),"pair":S.sim_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"gap":S.sim_fixture_gap(5,9),"drift":S.sim_drift_total([10,20],[7,25]),"seated":S.sim_seated_total([1,2,3],10)},sort_keys=True))

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "project": "pdbfixer",
+    "version": "1.12.0",
+    "metadata_url": "https://pypi.org/pypi/pdbfixer/json",
+    "sdist_name": "pdbfixer-1.12.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/da/bd/394c3185e4b9fbacf803651a374e99e597d3411d316784f8ea6d8fc17af5/pdbfixer-1.12.0.tar.gz",
+    "sdist_bytes": 665893,
+    "published_sha256": "82e54074b33eb00270e9a439c8633fcf82cd3ab7a36561b01425a260c0fc4143",
+    "computed_sha256": "82e54074b33eb00270e9a439c8633fcf82cd3ab7a36561b01425a260c0fc4143",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 2835
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "PDBFixer's protein-structure preparation surface in field form: missing-heavy-atom identification against residue templates, nonstandard-residue identification, heterogen removal, and structure centre. Presence/absence per template atom is a ResidentArray of waveform-carried flags whose read-backs decide the missing list (SIL-07); coordinates land as ResidentArrays and the centre is read back from them; counts are WaveScalars (SIL-12). STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The template table carried here is the documented ALA/GLY/SER core of the surface; the upstream full residue-template library stands in the fetched source in the board scratch.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

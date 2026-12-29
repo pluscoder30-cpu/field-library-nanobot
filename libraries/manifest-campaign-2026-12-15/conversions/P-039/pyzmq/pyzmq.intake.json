@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "pyzmq",
+    "version": "27.3.0",
+    "metadata_url": "https://pypi.org/pypi/pyzmq/json",
+    "sdist_name": "pyzmq-27.3.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/e2/e1/ea46ab0d707219c098065a37d2add5b53d3b124241aa19429bcd0863e5b4/pyzmq-27.3.0.tar.gz",
+    "sdist_bytes": 293249,
+    "published_sha256": "bbedb3d1d99babc625f1dd9d7438acefd442b36b75073fd6bc1ef7c0a4b96d56",
+    "computed_sha256": "bbedb3d1d99babc625f1dd9d7438acefd442b36b75073fd6bc1ef7c0a4b96d56",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 30347
+  },
+  "licence": "BSD-3-Clause / LGPL (upstream licence files in the fetched tree) (upstream); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-09 (messaging I/O leg -> in-process resident frame carriage; outside peers are guest contracts)",
+    "SIL-10 (serialisation / hash leg -> deterministic bytes and re-derived digest)"
+  ],
+  "conversion_centre": "PyZMQ's documented messaging surface (Frame, multipart Message, paired endpoints, send/recv/poll) in field form: frame bytes are seated byte-by-byte in ResidentArray residence and rebuilt from the read-back alone; queue depth and the poll judgement read resident counts back. Outside network peers stand as guest contracts, never claimed converted. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The converted surface is the in-process paired-endpoint core of the documented messaging surface; outside network endpoints and peers stand as guest contracts at their label, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-039/src/), where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

@@ -1,0 +1,2 @@
+import json, nanointeraction as S
+print(json.dumps({"total":S.map_total([1000,792,721]),"count":S.map_count([1000,792,721]),"max":S.map_max([1000,792,721]),"pair":S.pair_strength(1000,792,1),"reach":S.reach_count([1000,1000,1000],500),"gate":S.interaction_gate(1000,792,1,396),"seal":S.interaction_seal([396,240]),"match":S.seal_matches([396,240],S.interaction_seal([396,240])),"stamp":S.last_call_ordered()},sort_keys=True))

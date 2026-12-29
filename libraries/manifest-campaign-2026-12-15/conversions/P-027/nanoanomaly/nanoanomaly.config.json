@@ -1,0 +1,80 @@
+{
+ "name": "nanoanomaly",
+ "upstream_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoanomaly/reference",
+ "converted_tree": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoanomaly/created",
+ "converted_surface": [
+  "nanoanomaly"
+ ],
+ "suite": {
+  "parser": "pytest",
+  "mode": "per_file",
+  "test_root": "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoanomaly/tests",
+  "test_files": [
+   "test_nanoanomaly_surface.py"
+  ],
+  "timeout_seconds": 600,
+  "upstream": {
+   "cwd": "{upstream}",
+   "env": {
+    "PYTHONPATH": "{upstream}"
+   },
+   "command": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "--capture=no",
+    "-q",
+    "{testfile}"
+   ]
+  },
+  "converted": {
+   "cwd": "{converted}",
+   "env": {
+    "PYTHONPATH": "{converted}"
+   },
+   "command": [
+    "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "--capture=no",
+    "-q",
+    "{testfile}"
+   ]
+  }
+ },
+ "captures": [
+  {
+   "name": "nanoanomaly-behaviour",
+   "mode": "stdout",
+   "timeout_seconds": 120,
+   "upstream": {
+    "cwd": "{upstream}",
+    "env": {
+     "PYTHONPATH": "{upstream}"
+    },
+    "command": [
+     "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+     "{config_dir}/capture.py"
+    ]
+   },
+   "converted": {
+    "cwd": "{converted}",
+    "env": {
+     "PYTHONPATH": "{converted}"
+    },
+    "command": [
+     "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/board-000/harness/.venv/bin/python",
+     "{config_dir}/capture.py"
+    ]
+   }
+  }
+ ],
+ "landings": [
+  "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoanomaly/created",
+  "/home/hatch/workspace/opencode-field/manifest-campaign-2026-12-15/conversions/P-027/nanoanomaly/reference"
+ ]
+}

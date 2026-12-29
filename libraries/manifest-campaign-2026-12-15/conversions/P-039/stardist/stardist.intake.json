@@ -1,0 +1,32 @@
+{
+  "source": {
+    "project": "stardist",
+    "version": "0.9.2",
+    "metadata_url": "https://pypi.org/pypi/stardist/json",
+    "sdist_name": "stardist-0.9.2.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/0e/90/a45dcbf00d98b25b81864486a43c125ed8146750c0420746a2b90c056fca/stardist-0.9.2.tar.gz",
+    "sdist_bytes": 890804,
+    "published_sha256": "65120fe0a092608f3d76fc664c67cdf147d02ac4a101937fb806a60a7bcb055a",
+    "computed_sha256": "65120fe0a092608f3d76fc664c67cdf147d02ac4a101937fb806a60a7bcb055a",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 53505
+  },
+  "licence": "BSD-3-Clause License (upstream); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "StarDist's documented star-convex segmentation geometry surface (mask centroid, radial distance profile, polygon reconstruction, polygon area) in field form: image coordinates and radii land in ResidentArray residence and every measured quantity is computed over read-backs. Any pretrained model weights are a guest contract at their label, named in the record, never fetched, seated, or converted. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The converted surface covers the documented star-convex geometry core at its label; pretrained weights stand as a guest contract, never converted, and no model body was fetched.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-039/src/), where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

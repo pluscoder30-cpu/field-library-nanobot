@@ -1,0 +1,34 @@
+{
+ "source": {
+  "project": "NanoLedger",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source: /home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-D.md, Category D entry 16 (NanoLedger) \u2014 design source, no archive",
+  "sdist_name": "design source, no archive",
+  "sdist_url": "/home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-D.md (Category D entry 16) \u2014 design source, no archive",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive \u2014 no digest published)",
+  "computed_sha256": "design source, no archive \u2014 no archive digest computed; the design file stands as the source",
+  "match": "design source, no archive \u2014 the CATEGORY-D.md design entry is the source of record, stated plainly"
+ },
+ "licence": "Created for Chris Ayotte's NanoCore (Category D design, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-10 (dominant family)",
+  "SIL-12 (secondary)",
+  "SIL-07 (secondary)",
+  "SIL-01 (secondary)"
+ ],
+ "conversion_centre": "NanoLedger \u2014 CREATED-RUN: the designed surface of CATEGORY-D.md entry 16 (permanent experiment history in one append-only sealed ledger, following the two standing machines the design follows (the med bed chain under grammar phibed/receipt-v1, genesis sha256 of the PHIBED-GENESIS-phi-bed-1 seed, entries ordered by seq + prev_hash, never by wall time; the nanobot chain walked whole with 0 breaks): seal refuses a report with no model block, binds the input hash, and appends by seq + prev_hash; verify_chain walks the whole chain \u2014 sequence gapless, every prev_hash matching, genesis recomputing, body hashes recomputed through the SIL-10 digest road; quarantine_latch latches a failed chain and blocks emission; predecessor_keep keeps a repaired chain's original beside it, named, never destroyed; anchor_bind binds working state files into the chain. The ES256 attestation leg of the design stands at its recorded strength in the design and is not re-run on this desk; it is named in the standing limits, not silently dropped.) \u2014 created in field form at the design-battery label. The reference side is a plain reference implementation of that designed surface. Pass-through: quantities enter WaveScalar/ResidentArray and are read back; counts and totals are ResidentArray sums; every judgement is a WaveScalar cmp/flag read-back or a FieldClock compare of FieldClock readings (SIL-01), never a side counter; hashes, where the design binds by hash, go through the SIL-10 digest road. Replaced: plain value arrays by holographic address space computation (ResidentArray); scalars by resonance computation (WaveScalar); judgements by field computation; host hashing by the SIL-10 serialization/hash road. Dependencies named as the design names them: NanoProvenance (its grammar's origin half), NanoEvidence; the XFR sniffer receipt primitives the bed chain EXTENDs (canonical form, receipt hash, body, append) as the standing foundation, with the trust root standing in the XRF project as the record arranges it.",
+ "diff_summary": "In place of plain sums, extrema, comparisons and host hashing over the designed-surface quantities: ResidentArray sums, WaveScalar read-backs, WaveScalar cmp judgements, SIL-10 road digests where the design binds by hash, and FieldClock stamps compared as FieldClock readings. Battery is the design battery (CATEGORY-D.md entry 16, part 6) on both sides \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design battery \u2014 the battery is the design battery of CATEGORY-D.md for this library (part 6 of its entry), at the label stated there, not an upstream suite.",
+  "Dependencies named as the design names them: NanoProvenance (its grammar's origin half), NanoEvidence; the XFR sniffer receipt primitives the bed chain EXTENDs (canonical form, receipt hash, body, append) as the standing foundation, with the trust root standing in the XRF project as the record arranges it \u2014 sibling libraries not yet built stand named here; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "Quantities are integer-valued quantities (coherence readings in ten-thousandths where a gate applies, gate 5618 = 0.5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [
+  "The design battery's ES256 signature-mathematics leg is not run in this creation: the design itself grades that leg [RECORDED] at sampled strength with trust-root derivation not running on this desk; the linkage-and-hashes leg [VERIFIED] is what this battery implements, and the attestation leg stands named here at full strength rather than dropped."
+ ],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label \u2014 NanoLedger created surface in field form, design battery (CATEGORY-D.md entry 16 part 6) on both sides; capture byte-identical; joint check PASS. Never upgraded past that label."
+}

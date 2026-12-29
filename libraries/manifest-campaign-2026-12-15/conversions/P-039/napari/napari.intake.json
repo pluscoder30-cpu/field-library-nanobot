@@ -1,0 +1,38 @@
+{
+  "source": {
+    "project": "napari",
+    "version": "0.10.1",
+    "metadata_url": "https://files.pythonhosted.org/packages/46/87/ef62beb2305d3bfee5ec145d095b02eb324a64bd929b8c52fdb2786a494a/napari-0.10.1.tar.gz",
+    "sdist_name": "napari-0.10.1.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/46/87/ef62beb2305d3bfee5ec145d095b02eb324a64bd929b8c52fdb2786a494a/napari-0.10.1.tar.gz",
+    "sdist_bytes": 3474750,
+    "published_sha256": "617373b4f2c5356cf2bc3e8ab0111be5b6f8b9004e069fa9deff81bd58fa6c08",
+    "computed_sha256": "617373b4f2c5356cf2bc3e8ab0111be5b6f8b9004e069fa9deff81bd58fa6c08",
+    "match": "exact"
+  },
+  "licence": "BSD 3-Clause License (upstream, in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-02 (13 sample hits)",
+    "SIL-04 (5 sample hits)",
+    "SIL-05 (17 sample hits)",
+    "SIL-07 (98 sample hits)",
+    "SIL-08 (11 sample hits)",
+    "SIL-09 (14 sample hits)",
+    "SIL-10 (3 sample hits)",
+    "SIL-12 (9 sample hits)"
+  ],
+  "conversion_centre": "Napari's documented surface implemented in field form (naparifield): multidimensional microscopy visualisation \u2014 image arrays, mean intensity, contrast, max/mean projections and layer blending. Image arrays stand resident (SIL-07); intensities are WaveScalars (SIL-12). Display/Qt bodies stand as guest contracts.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: display, Qt and rendering bodies a deployment binds to stand as guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the napari documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 199385,
+    "licence_head": "BSD 3-Clause License  Copyright (c) 2018, Napari All rights reserved.  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following condit"
+  }
+}

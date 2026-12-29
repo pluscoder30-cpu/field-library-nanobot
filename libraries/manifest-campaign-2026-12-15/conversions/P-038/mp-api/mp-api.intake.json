@@ -1,0 +1,37 @@
+{
+  "source": {
+    "project": "mp-api",
+    "version": "0.47.4",
+    "metadata_url": "https://github.com/materialsproject/api (intake P-038)",
+    "sdist_name": "mp_api-0.47.4.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/85/3d/0ec0f0e541a33a0b4dc78c493f264eef9d9628f156528d7d35b137d6b98b/mp_api-0.47.4.tar.gz",
+    "sdist_bytes": 231401,
+    "published_sha256": "1869d228e4fe538ae611406ec7c76387a6f2832e0421a0a65821947753165890",
+    "computed_sha256": "1869d228e4fe538ae611406ec7c76387a6f2832e0421a0a65821947753165890",
+    "match": "exact"
+  },
+  "licence": "BSD-style licence of the Regents of the University of California / Lawrence Berkeley National Laboratory (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (39 sample hits)",
+    "SIL-02 (105 sample hits)",
+    "SIL-03 (8 sample hits)",
+    "SIL-04 (67 sample hits)",
+    "SIL-05 (4 sample hits)",
+    "SIL-07 (100 sample hits)",
+    "SIL-08 (8 sample hits)",
+    "SIL-09 (110 sample hits)",
+    "SIL-10 (228 sample hits)",
+    "SIL-12 (543 sample hits)"
+  ],
+  "conversion_centre": "mp-api's documented Materials Project database-access surface implemented in field form (mpapifield): query definitions, returned material records and their carried quantities. Queries and material records are seated in the field form (ResidentArray / WaveScalar) and every deciding computation \u2014 filter judgements and summary quantities \u2014 is made over readbacks alone; the query fingerprint is a SIL-10 digest of the deterministic bytes built over the resident readback alone (SIL-07 / SIL-12). The outside Materials Project database endpoint stands as a GUEST CONTRACT (SIL-09), named in the standing limits, never claimed converted; incoming/test-side data is named in those terms.",
+  "diff_summary": "In place of plain dict queries, plain hashlib over plain query values, plain record dicts filtered and summarised as plain values, and remote static records: field-addressed NanoMaterialDB records carrying provenance (their query fingerprint), resident query and record quantities whose readbacks alone decide filtering and summary, and a fingerprint digested over resident readbacks alone. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contract: the outside Materials Project database endpoint (materialsproject.org API service) a deployment binds to is a named guest contract, never claimed converted.",
+    "Incoming/test-side data: the sample material records exercised by the battery and capture are incoming/test-side data, named in those terms; no live database call is made or claimed on this desk.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the mp-api Materials Project database-access surface (build_query, query_fingerprint, make_record, filter_records, summarize over incoming/test-side sample records), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

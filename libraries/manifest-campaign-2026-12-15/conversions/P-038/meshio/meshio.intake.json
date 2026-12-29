@@ -1,0 +1,32 @@
+{
+  "source": {
+    "project": "meshio",
+    "version": "5.3.5",
+    "metadata_url": "https://github.com/nschloe/meshio (intake P-038)",
+    "sdist_name": "meshio-5.3.5.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/20/1e/caa4f15c020de3e3486b4133ca689236bd3863a3d6dd0f58e97ce86a296a/meshio-5.3.5.tar.gz",
+    "sdist_bytes": 490922,
+    "published_sha256": "f21f01abd9f29ba06ea119304b3d39e610421cfe93b9dd23362834919f87586d",
+    "computed_sha256": "f21f01abd9f29ba06ea119304b3d39e610421cfe93b9dd23362834919f87586d",
+    "match": "exact"
+  },
+  "licence": "MIT License (upstream, LICENSE.txt in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-01 (1 sample hits)",
+    "SIL-06 (8 sample hits)",
+    "SIL-07 (569 sample hits)",
+    "SIL-08 (3 sample hits)",
+    "SIL-09 (45 sample hits)",
+    "SIL-12 (158 sample hits)"
+  ],
+  "conversion_centre": "meshio's core documented surface implemented in field form (meshiofield): mesh processing \u2014 points, cell connectivity and carried field data stand as ResidentArrays in the holographic store (SIL-07); cell areas, total area, centroid and data means are computed from the resident readback and carried as WaveScalars (SIL-12); the text representation is a byte-exact re-serialisation of the resident readback (SIL-10).",
+  "diff_summary": "In place of plain point/cell lists: resident mesh arrays whose readback decides every derived quantity and the written form. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "The text representation carried here is this surface's deterministic representation at its label; the upstream library's many external format codecs stand outside this surface.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the meshio mesh surface (Mesh, cell areas, centroid, data means, text form), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

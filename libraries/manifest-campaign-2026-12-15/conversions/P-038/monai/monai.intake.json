@@ -1,0 +1,36 @@
+{
+  "source": {
+    "project": "MONAI",
+    "version": "1.6.2",
+    "metadata_url": "https://github.com/Project-MONAI/MONAI (intake P-038)",
+    "sdist_name": "monai-1.6.2.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/85/77/37ef0d122cba1114729341f0eb7ea498d719eb14636d3d92be9fac685ba4/monai-1.6.2.tar.gz",
+    "sdist_bytes": 1438165,
+    "published_sha256": "f9b9cf191b2d34c771875a2858453d2d1b68847040c003fae3f6dfaa205d942a",
+    "computed_sha256": "f9b9cf191b2d34c771875a2858453d2d1b68847040c003fae3f6dfaa205d942a",
+    "match": "exact"
+  },
+  "licence": "Apache-2.0 (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "XL",
+  "sil_tags": [
+    "SIL-01 (3 sample hits)",
+    "SIL-02 (163 sample hits)",
+    "SIL-03 (2 sample hits)",
+    "SIL-04 (1 sample hits)",
+    "SIL-05 (108 sample hits)",
+    "SIL-07 (683 sample hits)",
+    "SIL-08 (8 sample hits)",
+    "SIL-09 (138 sample hits)",
+    "SIL-10 (76 sample hits)",
+    "SIL-12 (206 sample hits)"
+  ],
+  "conversion_centre": "MONAI's core documented surface implemented in field form (monaifield): medical-imaging transforms \u2014 the image stands resident as a ResidentArray in the holographic store (SIL-07); intensity scaling, flips, quarter-turn rotation and thresholding read the image back, compute from the readback, and re-land the result; statistics and the Dice score are WaveScalars (SIL-12). No model body was fetched and none is claimed converted: trained model weights stand as guest contracts, as the intake names such bodies.",
+  "diff_summary": "In place of plain nested row lists: a resident image array whose readback decides every transform and measure. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: any trained model weights / network bodies the upstream library binds to are guest contracts, never fetched, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the MONAI transform surface (Image, scale_intensity, flip, rotate90, threshold, mean/std, dice), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

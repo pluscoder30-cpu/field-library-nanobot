@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "pydicom",
+    "version": "3.0.2",
+    "metadata_url": "https://pypi.org/pypi/pydicom/json",
+    "sdist_name": "pydicom-3.0.2.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/7a/de/52aaf905f1f0ae7aba85996e2592ea2c1fe49157f3cfbcd1871965bdb51d/pydicom-3.0.2.tar.gz",
+    "sdist_bytes": 2886792,
+    "published_sha256": "5942bfc2d72c6fa4b3b5b62c527f54b7f2355f21d6f5d296df6bb30188df6a4f",
+    "computed_sha256": "5942bfc2d72c6fa4b3b5b62c527f54b7f2355f21d6f5d296df6bb30188df6a4f",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 204065
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched tree - 'Except for portions outlined below, pydicom is released under an MIT license'); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)",
+    "SIL-10 (serialisation / hash leg -> byte-form encode/decode)"
+  ],
+  "conversion_centre": "pydicom's DICOM data-processing surface in field form: explicit-VR little-endian dataset encode/decode, pixel-data extraction, windowing, and pixel statistics. Tag numbers and element lengths are WaveScalars (SIL-12); pixel bytes and pixel values land as ResidentArrays (SIL-07) and every statistic and windowed value is computed over the read-backs; the byte form itself is the SIL-10 serialisation leg. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The byte form converted is the documented explicit-VR little-endian transfer syntax core; transfer-syntax conversion and file-meta handling stand in the fetched source in the board scratch.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

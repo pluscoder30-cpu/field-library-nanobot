@@ -1,0 +1,31 @@
+{
+ "source": {
+  "project": "NanoProof",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source: /home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-D.md, Category D entry 19 (NanoProof) \u2014 design source, no archive",
+  "sdist_name": "design source, no archive",
+  "sdist_url": "/home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-D.md (Category D entry 19) \u2014 design source, no archive",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive \u2014 no digest published)",
+  "computed_sha256": "design source, no archive \u2014 no archive digest computed; the design file stands as the source",
+  "match": "design source, no archive \u2014 the CATEGORY-D.md design entry is the source of record, stated plainly"
+ },
+ "licence": "Created for Chris Ayotte's NanoCore (Category D design, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-12 (dominant family)",
+  "SIL-07 (secondary)",
+  "SIL-01 (secondary)"
+ ],
+ "conversion_centre": "NanoProof \u2014 CREATED-RUN: the designed surface of CATEGORY-D.md entry 19 (verification of mathematical and computational properties \u2014 what can be shown from the record's own arithmetic, shown: property_state states the property as a checkable assertion over named quantities; proof_run runs the assertion against the standing carriers in the field form, not against a value-domain copy; closure_measure prints the worst closure delta; tamper_counterproof runs the property's falsifier set as part of the proof, each tamper form failing as it must. The gate stands at exactly 0.5618 (5618 ten-thousandths) in its own place, never blended with any other register's quantity, and no true zero stands in any sample. A fixture assertion known false by construction fails its proof run, and the same assertion with one quantity moved across the gate lands on the correct side both times \u2014 the threshold boundary form at its standing bar.) \u2014 created in field form at the design-battery label. The reference side is a plain reference implementation of that designed surface. Pass-through: quantities enter WaveScalar/ResidentArray and are read back; counts and totals are ResidentArray sums; every judgement is a WaveScalar cmp/flag read-back or a FieldClock compare of FieldClock readings (SIL-01), never a side counter; hashes, where the design binds by hash, go through the SIL-10 digest road. Replaced: plain value arrays by holographic address space computation (ResidentArray); scalars by resonance computation (WaveScalar); judgements by field computation; host hashing by the SIL-10 serialization/hash road. Dependencies named as the design names them: NanoLedger, NanoFalsify, NanoVerify; converted SymPy in converted form as the symbolic foundation, the field form governing every run.",
+ "diff_summary": "In place of plain sums, extrema, comparisons and host hashing over the designed-surface quantities: ResidentArray sums, WaveScalar read-backs, WaveScalar cmp judgements, SIL-10 road digests where the design binds by hash, and FieldClock stamps compared as FieldClock readings. Battery is the design battery (CATEGORY-D.md entry 19, part 6) on both sides \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design battery \u2014 the battery is the design battery of CATEGORY-D.md for this library (part 6 of its entry), at the label stated there, not an upstream suite.",
+  "Dependencies named as the design names them: NanoLedger, NanoFalsify, NanoVerify; converted SymPy in converted form as the symbolic foundation, the field form governing every run \u2014 sibling libraries not yet built stand named here; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "Quantities are integer-valued quantities (coherence readings in ten-thousandths where a gate applies, gate 5618 = 0.5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label \u2014 NanoProof created surface in field form, design battery (CATEGORY-D.md entry 19 part 6) on both sides; capture byte-identical; joint check PASS. Never upgraded past that label."
+}

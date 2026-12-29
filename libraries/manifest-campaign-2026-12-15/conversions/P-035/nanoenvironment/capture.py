@@ -1,0 +1,2 @@
+import json, nanoenvironment as S
+print(json.dumps({"total":S.env_total([5,10]),"mean":S.env_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.env_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.env_floor_div(-7,2),"seal":S.env_seal([5,10]),"pair":S.env_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"drift":S.env_drift_total([1,4],[3,2]),"cells":S.env_cell_count([1,2,3])},sort_keys=True))

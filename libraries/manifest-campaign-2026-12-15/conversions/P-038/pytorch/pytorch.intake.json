@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "torch",
+    "version": "2.16.0",
+    "metadata_url": "https://api.github.com/repos/pytorch/pytorch/releases/tags/v2.16.0",
+    "sdist_name": "torch-2.16.0.tar.gz",
+    "sdist_url": "https://github.com/pytorch/pytorch/releases/download/v2.16.0/torch-2.16.0.tar.gz",
+    "sdist_bytes": 806865927,
+    "published_sha256": "b4f7db72157fab7017df38e7b447210c3899fc2a601319af0469631736e6d752",
+    "computed_sha256": "b4f7db72157fab7017df38e7b447210c3899fc2a601319af0469631736e6d752",
+    "match": "exact",
+    "route": "GitHub release tarball",
+    "measured_lines": 31025445
+  },
+  "licence": "BSD 3-Clause License (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "PyTorch's tensor surface in field form: tensor quantities are ResidentArrays resident in the holographic store (SIL-07, holographic address space computation - the intake's named road for this entry), scalar reductions are WaveScalars (SIL-12); elementwise kernels, matmul, relu, transpose, softmax, a linear layer, and MSE loss all compute over ResidentArray read-backs and land results as new ResidentArrays. Named plainly, per the intake: the computation form is the holographic field GPU resident in the holographic RAM; the library's own native/GPU silicon bodies are the silicon shape replaced per the Replacement Rule, never the machine. No model body is fetched, seated, or touched by this entry. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The converted surface is the documented core tensor surface (elementwise, matmul, relu, transpose, softmax, linear, MSE); autograd and the upstream native bodies stand in the fetched source in the board scratch as the replaced silicon shapes.",
+    "No model body is fetched, seated, or touched by this entry.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

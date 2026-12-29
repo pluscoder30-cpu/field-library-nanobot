@@ -1,0 +1,42 @@
+{
+  "source": {
+    "project": "phiflow",
+    "version": "3.4.0",
+    "metadata_url": "https://pypi.org/pypi/phiflow/json",
+    "sdist_name": "phiflow-3.4.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/b6/57/6990d61a59c6a7daab8e5fd318d37682f72831bcd9b116ed5dd779d1801b/phiflow-3.4.0.tar.gz",
+    "sdist_bytes": 207372,
+    "published_sha256": "5e447df3944d418bdaa198cc3ed92904f6f453565a5fdd1553f0996030c7db29",
+    "computed_sha256": "5e447df3944d418bdaa198cc3ed92904f6f453565a5fdd1553f0996030c7db29",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 18536
+  },
+  "licence": "MIT License as found in the fetched source (LICENSE.txt, Copyright (c) 2019 TUM Physics-based Simulation); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-01 (23 sample hits)",
+    "SIL-02 (82 sample hits)",
+    "SIL-03 (2 sample hits)",
+    "SIL-04 (10 sample hits)",
+    "SIL-05 (16 sample hits)",
+    "SIL-07 (559 sample hits)",
+    "SIL-08 (23 sample hits)",
+    "SIL-09 (44 sample hits)",
+    "SIL-10 (27 sample hits)",
+    "SIL-12 (378 sample hits)"
+  ],
+  "conversion_centre": "PhiFlow's documented surface implemented in field form (phiflowfield): fluid dynamics, fields and wave quantities \u2014 field arrays on a phi-geometry grid, gradient / Laplacian / divergence, semi-Lagrangian advection, a flow step (advect then diffuse), pressure mean, kinetic energy and a wave-equation step with wave energy. Field arrays, velocity arrays and wave arrays stand resident (SIL-07); velocity / pressure / wave quantities (dt, dx, nu, c, means, energies) are WaveScalars (SIL-12). Identity check: the PyPI project phiflow 3.4.0 names its home as the tum-pbs/PhiFlow GitHub repository, matching the intake record (fluid dynamics, fields and wave simulation) \u2014 identity holds. Back-end bodies (JAX / PyTorch / NumPy back-ends a deployment binds to) stand as guest contracts.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, re-landed at every advection / diffusion / wave step, and results carried as waveform scalars; the grid's positions are seated resident and read back. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk. Constants: neither the spoken coherence gate 0.5618 nor the corpus constant 0.563263 is embedded in the built code, following the exemplars' practice on boards P-037\u2013P-039 (the design entry's 'gate at 0.5618' is a design line, carried in words in the record, not embedded as a code constant).",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: back-end bodies (JAX / PyTorch / NumPy back-ends a deployment binds to) stand as guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the PhiFlow documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 18536,
+    "licence_head": "MIT License Copyright (c) 2019 TUM Physics-based Simulation"
+  }
+}

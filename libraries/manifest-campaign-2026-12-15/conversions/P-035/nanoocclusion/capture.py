@@ -1,0 +1,2 @@
+import json, nanoocclusion as S
+print(json.dumps({"total":S.occ_total([5,10]),"mean":S.occ_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.occ_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.occ_floor_div(-7,2),"seal":S.occ_seal([5,10]),"pair":S.occ_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"blocked":S.occ_blocked_count([1,5,9],5),"firstblocked":S.occ_first_blocked([1,5],5)},sort_keys=True))

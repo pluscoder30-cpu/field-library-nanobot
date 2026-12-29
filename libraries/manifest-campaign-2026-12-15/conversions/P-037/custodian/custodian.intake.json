@@ -1,0 +1,36 @@
+{
+  "source": {
+    "project": "custodian",
+    "version": "2026.11.30",
+    "metadata_url": "https://github.com/materialsproject/custodian (intake P-037)",
+    "sdist_name": "custodian-2026.11.30.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/71/a4/6f8a0922a51dd46fa86395943351a44c6cd58f0bda5ce19f16c3174adf2b/custodian-2026.11.30.tar.gz",
+    "sdist_bytes": 123909,
+    "published_sha256": "f529ed748a08b858d8cf0035dbb6ec28b98627b6e7523eb42a9f412ef08b6312",
+    "computed_sha256": "f529ed748a08b858d8cf0035dbb6ec28b98627b6e7523eb42a9f412ef08b6312",
+    "match": "exact"
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-01 (15 sample hits)",
+    "SIL-02 (26 sample hits)",
+    "SIL-03 (2 sample hits)",
+    "SIL-06 (12 sample hits)",
+    "SIL-07 (206 sample hits)",
+    "SIL-08 (6 sample hits)",
+    "SIL-09 (25 sample hits)",
+    "SIL-10 (21 sample hits)",
+    "SIL-12 (104 sample hits)"
+  ],
+  "conversion_centre": "custodian's core documented surface implemented in field form (custodianfield): computational job management and failure handling \u2014 jobs run in sequence; a job raising a named error is handed to the handler registered for that error, whose correction is applied before the retry; a job with no handler, or one exhausting its corrections, stands failed. The run log stands as rows in a ResidentArray (SIL-07) and final status is re-judged from that readback; attempt and correction counts are WaveScalars (SIL-12) at their judgements; a correction carries a field stamp (SIL-04). The jobs' actions and handlers' fixes are the caller's code \u2014 guest contracts at the boundary.",
+  "diff_summary": "In place of a plain list log and int counters: resident run-log rows, status judged from the readback, waveform counts, field-stamped corrections. The battery is the documented-surface battery (4 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "Guest contracts, named: the jobs' own actions (the external computations being managed) and the handlers' fixes are the caller's code and stand as guest contracts; the management and failure-handling judgement around them is what converts."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the custodian job-management / failure-handling surface, documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Job actions and fixes stand as guest contracts, named above. Never upgraded past that label."
+}

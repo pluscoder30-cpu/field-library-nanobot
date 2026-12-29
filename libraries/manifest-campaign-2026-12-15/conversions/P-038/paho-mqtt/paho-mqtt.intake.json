@@ -1,0 +1,34 @@
+{
+  "source": {
+    "project": "paho-mqtt",
+    "version": "2.2.0",
+    "metadata_url": "https://pypi.org/pypi/paho-mqtt/json",
+    "sdist_name": "paho_mqtt-2.2.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/da/66/bba39edaac853235385c59e1e30600cd104b8779164c181780742d8095fc/paho_mqtt-2.2.0.tar.gz",
+    "sdist_bytes": 133751,
+    "published_sha256": "bcf706f03f1f49e0fc3ae166dc7b67ee35463496f8bdfd7c9c36181f6ba635c9",
+    "computed_sha256": "bcf706f03f1f49e0fc3ae166dc7b67ee35463496f8bdfd7c9c36181f6ba635c9",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 15815
+  },
+  "licence": "Eclipse Public License 2.0 / Eclipse Distribution License 1.0 (dual, upstream, LICENSE.txt in the fetched tree); the work stands under Chris's Dual License.",
+  "tier": "S",
+  "sil_tags": [
+    "SIL-09 (network I/O leg -> own transport logic in field form, outside brokers/peers as guest contracts)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)",
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-01 (host clock -> FieldClock, ordering judged on clock readings)"
+  ],
+  "conversion_centre": "Paho MQTT's messaging surface in field form: the MQTT remaining-length codec, PUBLISH packet build/parse, topic-filter matching, and packet-id sequencing. Payload bytes land as a ResidentArray in the holographic store (SIL-07) and are read back byte-for-byte; the remaining length and packet id are WaveScalars (SIL-12); publication ordering is judged on FieldClock readings, taken, stored, and compared (SIL-01). The library's own transport logic converts (SIL-09); the outside broker and networked peers stand as guest contracts, named, never claimed converted. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "No broker connection is opened by the converted form: the broker and peers are guest contracts (SIL-09), named in the code and in this record.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

@@ -1,0 +1,38 @@
+{
+  "source": {
+    "project": "atomate2",
+    "version": "0.1.8",
+    "metadata_url": "https://github.com/materialsproject/atomate2 (intake P-037)",
+    "sdist_name": "atomate2-0.1.8.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/db/59/00c123526522c7ea2ecce8c61d6042a210fb1128beaddd155a1753e1abdd/atomate2-0.1.8.tar.gz",
+    "sdist_bytes": 485741,
+    "published_sha256": "9b4c784b78c1e04cd87d2d035a37d26931faf581bd747f07c4054a17a95bf1ec",
+    "computed_sha256": "9b4c784b78c1e04cd87d2d035a37d26931faf581bd747f07c4054a17a95bf1ec",
+    "match": "exact"
+  },
+  "licence": "BSD-style licence of the Regents of the University of California / Lawrence Berkeley National Laboratory (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (52 sample hits)",
+    "SIL-02 (26 sample hits)",
+    "SIL-03 (3 sample hits)",
+    "SIL-05 (88 sample hits)",
+    "SIL-06 (14 sample hits)",
+    "SIL-07 (604 sample hits)",
+    "SIL-08 (24 sample hits)",
+    "SIL-09 (128 sample hits)",
+    "SIL-10 (270 sample hits)",
+    "SIL-11 (1 sample hits)",
+    "SIL-12 (1267 sample hits)"
+  ],
+  "conversion_centre": "atomate2's core documented surface implemented in field form (atomate2field): automated materials-workflow construction \u2014 Jobs carrying a priority and an output quantity, a Flow with named dependencies, dependency-first execution order (highest priority first among ready jobs), cycle detection, and the summed carried output. The dependency graph stands as rows in a ResidentArray (SIL-07); priorities and outputs are WaveScalars (SIL-12); the external codes and executors a job drives stand outside as guest contracts (SIL-09).",
+  "diff_summary": "In place of plain dicts, lists and floats: resident dependency rows judged from the readback, waveform priorities and outputs. The battery is the documented-surface battery (6 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "Guest contracts, named: the materials codes and remote executors a real atomate2 job drives stand outside as guest contracts (SIL-09) and are not claimed converted; this conversion is the workflow construction and ordering surface."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the atomate2 workflow construction / ordering surface, documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. External codes and executors stand as guest contracts, named above. Never upgraded past that label."
+}

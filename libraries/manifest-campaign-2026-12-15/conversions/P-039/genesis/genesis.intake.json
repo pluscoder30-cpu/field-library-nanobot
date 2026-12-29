@@ -1,0 +1,42 @@
+{
+  "source": {
+    "project": "Genesis",
+    "version": "1.7.0",
+    "metadata_url": "https://github.com/Genesis-Embodied-AI/Genesis/archive/refs/tags/v1.7.0.tar.gz",
+    "sdist_name": "genesis-1.7.0.tar.gz",
+    "sdist_url": "https://github.com/Genesis-Embodied-AI/Genesis/archive/refs/tags/v1.7.0.tar.gz",
+    "sdist_bytes": 87064200,
+    "published_sha256": "none published for this route \u2014 computed digest carried",
+    "computed_sha256": "48439472df286cd74406e5dd0724dd8fb42e58523589aebf320aa822b0fe91f2",
+    "match": "no published digest \u2014 computed digest carried"
+  },
+  "licence": "Apache License 2.0 (upstream LICENSE in the fetched source); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (75 sample hits)",
+    "SIL-02 (1254 sample hits)",
+    "SIL-03 (19 sample hits)",
+    "SIL-04 (108 sample hits)",
+    "SIL-05 (277 sample hits)",
+    "SIL-06 (9 sample hits)",
+    "SIL-07 (11489 sample hits)",
+    "SIL-08 (667 sample hits)",
+    "SIL-09 (75 sample hits)",
+    "SIL-10 (93 sample hits)",
+    "SIL-11 (7 sample hits)",
+    "SIL-12 (7114 sample hits)"
+  ],
+  "conversion_centre": "Genesis's documented surface implemented in field form (genesisfield): multi-physics and particle simulation, scene/entity surface \u2014 spring force/energy between particles, kinetic and gravitational energies, total energy, a semi-implicit step, and scene energy/step over entities. Particle and body states stand resident (SIL-07); energies are WaveScalars (SIL-12). No PyPI sdist is published for genesis-world at the current release (wheel-only since 0.3.0), so the official GitHub release tarball was fetched; no digest is published for that route \u2014 the computed digest is carried. Compiled multi-physics kernel bodies stand as guest contracts.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: compiled multi-physics kernel bodies (the compiled solver/kernel bodies a deployment binds to) stand as guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the Genesis documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 293704,
+    "licence_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/"
+  }
+}

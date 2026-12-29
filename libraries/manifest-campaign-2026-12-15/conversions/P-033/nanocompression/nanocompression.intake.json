@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "NanoCompression",
+  "version": "design 2026-12-12",
+  "metadata_url": "design source: /home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-G.md, Category G entry 13 (NanoCompression) \u2014 design source, no archive",
+  "sdist_name": "design source, no archive",
+  "sdist_url": "/home/hatch/workspace/opencode-field/nanobot-library-research/CATEGORY-G.md (Category G entry 13) \u2014 design source, no archive",
+  "sdist_bytes": 0,
+  "published_sha256": "\u2014 (design source, no archive \u2014 no digest published)",
+  "computed_sha256": "design source, no archive \u2014 no archive digest computed; the design file stands as the source",
+  "match": "design source, no archive \u2014 the CATEGORY-G.md design entry is the source of record, stated plainly"
+ },
+ "licence": "Created for Chris Ayotte's NanoCore (Category G design, 2026-12-12); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-12 (dominant family)",
+  "SIL-07 (secondary)",
+  "SIL-01 (secondary)",
+  "SIL-10 (secondary)"
+ ],
+ "conversion_centre": "NanoCompression \u2014 CREATED-RUN: the designed surface of CATEGORY-G.md entry 13 \u2014 created in field form at the design-battery label. The reference side is a plain reference implementation of that designed surface. Pass-through: every integer quantity is carried in the form's integer-exact leg \u2014 a ResidentArray of base-2^26 limbs, little-endian, landed and read back; arithmetic and judgements are limb-wise over the read-backs through the _cmp/_flag helpers; division is limb long division with floor semantics on negatives, never repeated subtraction and never a scaled-and-truncated derivative judgement; no integer ever seats as a bare float. Counts and totals are ResidentArray read-back sums; the gate judgement at 0.5618 (5618 ten-thousandths) is a WaveScalar cmp/flag read-back, never a side counter; paired quantities are judged with lengths compared before any paired count is spoken (never length-blind); the seal feeds the SIL-10 road's digest the byte form the reference implements (repr of the value list, and repr of the pair of lists for paired seals), so digest values agree across sides at every magnitude and seals interoperate cross-side; FieldClock ordering compares FieldClock readings (SIL-01). Replaced: plain value arrays by holographic address space computation (ResidentArray, SIL-07); scalars by resonance computation (WaveScalar, SIL-12); host-clock judgements by field computation (FieldClock, SIL-01); seals by the SIL-10 road (SIL-10). Dependencies named as the design names them in CATEGORY-G.md entry 13 part 5 \u2014 sibling libraries stand named there; this library's designed surface is built on the Board 000 roads.",
+ "diff_summary": "In place of plain sums, extrema, comparisons, hashing and a stored-timestamp clock over the designed-surface quantities: ResidentArray limb-exact sums and read-backs, WaveScalar cmp judgements at the 0.5618 gate, SIL-10 road seals fed the reference's raw byte forms, and FieldClock stamps compared as FieldClock readings. Battery is the design battery (CATEGORY-G.md entry 13, part 6) on both sides, implemented as the surface tests named in the record \u2014 named at that label.",
+ "standing_limits": [
+  "Battery label: design battery \u2014 CATEGORY-G.md entry 13 part 6, implemented as the surface battery on both sides at that label; run through the Board 000 harness, joint PASS and byte-identical captures are the landing bar. The seal is the SIL-10 road digest of the reference's own byte form (repr of the value list), so seal values agree across sides and seals interoperate.",
+  "Dependencies named as the design names them (CATEGORY-G.md entry 13 part 5) \u2014 sibling libraries not yet built stand named there; this library's designed surface is built on the Board 000 roads and the standard library only.",
+  "Quantities are integer-valued quantities (coherence readings in ten-thousandths, gate 5618 = 0.5618), so no float shadow computation stands in the created form.",
+  "On this desk, the created module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CREATED-RUN at the design-battery label \u2014 NanoCompression created surface in field form, design battery (CATEGORY-G.md entry 13 part 6) on both sides; capture byte-identical; joint check PASS. Never upgraded past that label."
+}

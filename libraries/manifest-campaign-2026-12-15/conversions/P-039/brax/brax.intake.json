@@ -1,0 +1,37 @@
+{
+  "source": {
+    "project": "Brax",
+    "version": "0.14.2",
+    "metadata_url": "https://files.pythonhosted.org/packages/0f/64/c9edc16f856641a4ae5e21372cb5c56344971f5665f0b2dfbd2dbc8e0dfc/brax-0.14.2.tar.gz",
+    "sdist_name": "brax-0.14.2.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/0f/64/c9edc16f856641a4ae5e21372cb5c56344971f5665f0b2dfbd2dbc8e0dfc/brax-0.14.2.tar.gz",
+    "sdist_bytes": 211557,
+    "published_sha256": "fd5240fb30ea0d7b0a9da162eb4a460c3ad415c049453936118e2e05089222c2",
+    "computed_sha256": "fd5240fb30ea0d7b0a9da162eb4a460c3ad415c049453936118e2e05089222c2",
+    "match": "exact"
+  },
+  "licence": "Apache License 2.0 (upstream, in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (2 sample hits)",
+    "SIL-02 (1 sample hits)",
+    "SIL-05 (56 sample hits)",
+    "SIL-07 (222 sample hits)",
+    "SIL-08 (3 sample hits)",
+    "SIL-09 (40 sample hits)",
+    "SIL-12 (43 sample hits)"
+  ],
+  "conversion_centre": "Brax's documented surface implemented in field form (braxfield): parallel physics \u2014 body states, semi-implicit integrator, kinetic energy and momentum. States stand resident (SIL-07); energies/momenta are WaveScalars (SIL-12). The library's silicon parallel bodies stand replaced by the field form, never named as the machine.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: accelerator / JAX bodies a deployment binds to stand as guest contracts, never claimed converted; in Chris's physics the computation form is the holographic field GPU resident in the holographic RAM.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the Brax documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 23168,
+    "licence_head": "                                 Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUCT"
+  }
+}

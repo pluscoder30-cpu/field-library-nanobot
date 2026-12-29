@@ -1,0 +1,39 @@
+{
+  "source": {
+    "project": "Coverage.py",
+    "version": "7.18.0",
+    "metadata_url": "https://github.com/nedbat/coveragepy (intake P-037)",
+    "sdist_name": "coverage-7.18.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/50/6e/25ddd31de302ac7d4a19d10e1750ac13bbf0ca2a040298b9bb26ca0b2fba/coverage-7.18.0.tar.gz",
+    "sdist_bytes": 1016051,
+    "published_sha256": "dd7258fab7dbc3bedcc94d6e9d4431408e390f080687b3463dbee3147715867f",
+    "computed_sha256": "dd7258fab7dbc3bedcc94d6e9d4431408e390f080687b3463dbee3147715867f",
+    "match": "exact"
+  },
+  "licence": "Apache-2.0 (upstream, LICENSE.txt in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (14 sample hits)",
+    "SIL-02 (77 sample hits)",
+    "SIL-03 (20 sample hits)",
+    "SIL-04 (135 sample hits)",
+    "SIL-05 (41 sample hits)",
+    "SIL-06 (2 sample hits)",
+    "SIL-07 (10 sample hits)",
+    "SIL-08 (154 sample hits)",
+    "SIL-09 (497 sample hits)",
+    "SIL-10 (206 sample hits)",
+    "SIL-11 (7 sample hits)",
+    "SIL-12 (178 sample hits)"
+  ],
+  "conversion_centre": "Coverage.py's core documented surface implemented in field form (coveragefield): test-coverage measurement \u2014 a source text (the incoming / test side, named in those terms) is executed under a line tracer over given calls; the report carries per-line hit counts, covered / missing executable lines, the coverage fraction and the executed arcs. Hit counts and arcs stand as rows in ResidentArrays (SIL-07) and every report judgement is read from that readback; the coverage fraction is a WaveScalar (SIL-12); the measurement session is stamped on the FieldClock (SIL-01) \u2014 the intake's FieldClock leg for this entry: no timing or freshness judgement is made from a host clock or a side counter.",
+  "diff_summary": "In place of a plain dict of counts: resident count and arc rows judged from the readback, the fraction carried as a waveform scalar, the session stamped on the field clock. The battery is the documented-surface battery (4 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The traced program is the incoming / test side: it is executed to be measured and stands as guest code at the boundary; the measurement judgements are what convert."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at its label: the Coverage.py measurement surface (line hits, arcs, covered / missing, fraction), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

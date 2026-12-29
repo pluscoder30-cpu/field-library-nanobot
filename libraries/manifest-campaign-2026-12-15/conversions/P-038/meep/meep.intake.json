@@ -1,0 +1,34 @@
+{
+  "source": {
+    "project": "Meep",
+    "version": "v1.36.0",
+    "metadata_url": "https://github.com/NanoComp/meep (intake P-038)",
+    "sdist_name": "meep-v1.36.0.tar.gz",
+    "sdist_url": "https://api.github.com/repos/NanoComp/meep/tarball/v1.36.0",
+    "sdist_bytes": 47310771,
+    "published_sha256": "none published by the route (GitHub release tarball API publishes no digest)",
+    "computed_sha256": "145e46be8ae2d339b169e99cb58e760cb4b593d57ee80bb3bd309b8954bceb62",
+    "match": "no published digest \u2014 computed digest carried, stated exactly"
+  },
+  "licence": "GNU General Public License v2 (upstream, LICENSE in the fetched release tree); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (2 sample hits)",
+    "SIL-02 (1 sample hits)",
+    "SIL-05 (6 sample hits)",
+    "SIL-07 (774 sample hits)",
+    "SIL-08 (7 sample hits)",
+    "SIL-09 (13 sample hits)",
+    "SIL-12 (201 sample hits)"
+  ],
+  "conversion_centre": "Meep's core documented surface implemented in field form (meepfield): 1-D electromagnetic wave propagation \u2014 the Ez and Hy grids stand resident in ResidentArrays in the holographic store (SIL-07); every FDTD step reads both grids back, computes the Yee update from the readback, and re-lands the updated grids, so propagation is decided inside the form; reported field quantities are WaveScalars (SIL-12). The upstream compiled C++ core stands as a guest contract (SIL-08). Named plainly: the incoming/test side is the simulated side; this converted form is never called a simulation.",
+  "diff_summary": "In place of plain Python lists stepped in place: resident field grids, each step computed from the resident readback and re-landed. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: the upstream library's compiled C++ / MPI core stands as a guest contract (SIL-08), never claimed converted; this surface is the documented 1-D propagation surface at its label.",
+    "Source route note: the PyPI project named 'meep' (1.0.6) is an unrelated task-runner, not NanoComp/meep; it was set aside and the source was taken from the GitHub release tarball of the repository named in the intake, which publishes no sha256 digest \u2014 the computed digest is carried in the record, stated exactly.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the Meep 1-D propagation surface (Grid1D step/run, max_field, field_energy), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

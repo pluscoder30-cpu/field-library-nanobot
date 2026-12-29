@@ -1,0 +1,37 @@
+{
+  "source": {
+    "project": "Joblib",
+    "version": "1.6.0",
+    "metadata_url": "https://github.com/joblib/joblib (intake P-038)",
+    "sdist_name": "joblib-1.6.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/d5/1d/537ab090f302b838943a1b56497dd53059b9a9b46a074936470173a2e207/joblib-1.6.0.tar.gz",
+    "sdist_bytes": 327903,
+    "published_sha256": "2ccc96785b12046c08fd6d55839c12857831b54a3c1673ffadd2f04bfc4eda03",
+    "computed_sha256": "2ccc96785b12046c08fd6d55839c12857831b54a3c1673ffadd2f04bfc4eda03",
+    "match": "exact"
+  },
+  "licence": "BSD 3-Clause License (upstream, LICENSE.txt in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (9 sample hits)",
+    "SIL-02 (84 sample hits)",
+    "SIL-03 (11 sample hits)",
+    "SIL-04 (157 sample hits)",
+    "SIL-05 (1 sample hits)",
+    "SIL-06 (1 sample hits)",
+    "SIL-07 (214 sample hits)",
+    "SIL-08 (20 sample hits)",
+    "SIL-09 (68 sample hits)",
+    "SIL-10 (166 sample hits)",
+    "SIL-12 (21 sample hits)"
+  ],
+  "conversion_centre": "Joblib's core documented surface implemented in field form (joblibfield): computational caching and parallel mapping \u2014 cache keys, cached values with FieldClock-judged expiry, and mapped results. Cache keys are SIL-10 digests of the deterministic bytes of the argument readback from its ResidentArray (SIL-07); mapped values stand resident and results are WaveScalars (SIL-12); expiry stamps and judgements are FieldClock readings, read on both sides (SIL-01). Outside worker processes stand as guest contracts, named in the standing limits, never claimed converted.",
+  "diff_summary": "In place of plain hashlib over plain arguments, tick-counter expiry, and list maps: resident argument arrays whose readback feeds the digest, FieldClock stamps compared as readings, and resident maps carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: outside worker processes / process pools and on-disk cache stores a deployment binds to are named guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the Joblib caching / parallel-map surface (cache key, MemoryCache with FieldClock expiry, parallel_map, cached_call), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

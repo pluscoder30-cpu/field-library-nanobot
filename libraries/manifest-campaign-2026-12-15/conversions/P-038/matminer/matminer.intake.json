@@ -1,0 +1,35 @@
+{
+  "source": {
+    "project": "matminer",
+    "version": "0.10.1",
+    "metadata_url": "https://github.com/hackingmaterials/matminer (intake P-038)",
+    "sdist_name": "matminer-0.10.1.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/59/55/a7cde35ed88bfad2e231b829d02f9e23c89be2bb549cc726978227a47e76/matminer-0.10.1.tar.gz",
+    "sdist_bytes": 11673844,
+    "published_sha256": "6f52c821d3323f586a8f6f23e7eca296cb80ce5aab9754fc0c788c27ed73b5fa",
+    "computed_sha256": "6f52c821d3323f586a8f6f23e7eca296cb80ce5aab9754fc0c788c27ed73b5fa",
+    "match": "exact"
+  },
+  "licence": "BSD-style licence of the Regents of the University of California / Lawrence Berkeley National Laboratory (upstream, LICENSE in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-02 (13 sample hits)",
+    "SIL-03 (6 sample hits)",
+    "SIL-04 (2 sample hits)",
+    "SIL-06 (11 sample hits)",
+    "SIL-07 (248 sample hits)",
+    "SIL-08 (11 sample hits)",
+    "SIL-09 (116 sample hits)",
+    "SIL-10 (87 sample hits)",
+    "SIL-12 (176 sample hits)"
+  ],
+  "conversion_centre": "matminer's core documented surface implemented in field form (matminerfield): composition parsing and featurisation \u2014 element fractions and the elemental property columns stand as ResidentArrays in the holographic store (SIL-07), and every feature (fraction-weighted means and spread of atomic number, electronegativity and mass, oxide quantities, formula mass) is computed from the resident readback and carried as a WaveScalar (SIL-12).",
+  "diff_summary": "In place of plain dicts of fractions and float statistics: resident fraction / property arrays whose readback decides every feature. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "The elemental property table carried here is the documented surface's small working table (15 elements), named at that label; the upstream library's full datasets stand outside this surface.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the matminer composition / featurisation surface (parse_composition, featurize, formula_mass), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

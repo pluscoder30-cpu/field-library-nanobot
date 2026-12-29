@@ -1,0 +1,35 @@
+{
+  "source": {
+    "project": "SimpleITK",
+    "version": "2.6.0",
+    "metadata_url": "https://files.pythonhosted.org/packages/7c/2e/4b909b6869aead3244bcf368316b8c5da8b35ca7527e41e1cb29779eea39/simpleitk-2.6.0.tar.gz",
+    "sdist_name": "simpleitk-2.6.0.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/7c/2e/4b909b6869aead3244bcf368316b8c5da8b35ca7527e41e1cb29779eea39/simpleitk-2.6.0.tar.gz",
+    "sdist_bytes": 2081780,
+    "published_sha256": "28c3372c64a2c7c3beb35d91491553fc952bfaeb9495ecb054beca4fc78aae04",
+    "computed_sha256": "28c3372c64a2c7c3beb35d91491553fc952bfaeb9495ecb054beca4fc78aae04",
+    "match": "exact"
+  },
+  "licence": "Apache License 2.0 (upstream, in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-04 (11 sample hits)",
+    "SIL-07 (10 sample hits)",
+    "SIL-09 (43 sample hits)",
+    "SIL-10 (3 sample hits)",
+    "SIL-12 (224 sample hits)"
+  ],
+  "conversion_centre": "SimpleITK's documented surface implemented in field form (simpleitkfield): medical imaging analysis \u2014 mean intensity, threshold segmentation, Dice overlap, mask centroid and translation. Image arrays stand resident (SIL-07); measured quantities are WaveScalars (SIL-12). The compiled ITK body stands as a guest contract.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: the compiled ITK body a deployment binds to stands as a guest contract, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the SimpleITK documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 30295,
+    "licence_head": "                                  Apache License                            Version 2.0, January 2004                         http://www.apache.org/licenses/     TERMS AND CONDITIONS FOR USE, REPRODUC"
+  }
+}

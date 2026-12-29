@@ -1,0 +1,2 @@
+import json, nanoparallelworlds as S
+print(json.dumps({"total":S.par_total([5,10]),"mean":S.par_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.par_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.par_floor_div(-7,2),"seal":S.par_seal([5,10]),"pair":S.par_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"combined":S.par_combined_total([1,2],[3]),"divergence":S.par_first_divergence([1,2],[1,3])},sort_keys=True))

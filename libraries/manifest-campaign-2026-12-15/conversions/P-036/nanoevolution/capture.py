@@ -1,0 +1,2 @@
+import json, nanoevolution as S
+print(json.dumps({"total":S.evo_total([5,10]),"mean":S.evo_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.evo_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.evo_floor_div(-7,2),"seal":S.evo_seal([5,10]),"pair":S.evo_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"delta":S.evo_delta(5,9),"diff":S.evo_counted_diff([1,2,3],[1,9,3]),"quorum":S.evo_quorum_met([5618,5619,100],2)},sort_keys=True))

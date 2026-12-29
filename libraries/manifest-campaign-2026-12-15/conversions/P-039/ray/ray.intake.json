@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "ray",
+    "version": "ray-2.61.0",
+    "metadata_url": "https://github.com/ray-project/ray",
+    "sdist_name": "ray-ray-2.61.0.tar.gz",
+    "sdist_url": "https://github.com/ray-project/ray/archive/refs/tags/ray-2.61.0.tar.gz",
+    "sdist_bytes": 199918636,
+    "published_sha256": "none published on this route",
+    "computed_sha256": "b081c3a15aabcb4b47b34df7b229d4a1f62addf77de4d89e26b1da10a43820d2",
+    "match": "no published digest on this route; computed digest carried",
+    "route": "official GitHub release tarball (PyPI publishes wheels only, no sdist for ray)",
+    "measured_lines": 1757898
+  },
+  "licence": "Apache License 2.0 (upstream); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-01 (host clock -> FieldClock stamps, judged by elapsed over two readings)",
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)"
+  ],
+  "conversion_centre": "Ray's documented distributed-execution surface (remote registry, object put/get, task submission and result retrieval, execution order) in field form at the in-process label: task arguments and results pass through WaveScalar / ResidentArray read-backs, and execution order is judged by FieldClock execution stamps read back and compared. Outside worker processes and network endpoints stand as guest contracts, never claimed converted. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The converted surface is the in-process core of the documented execution surface; outside worker processes and network endpoints stand as guest contracts at their label, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-039/src/), where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

@@ -1,0 +1,2 @@
+import json, nanovisualize as S
+print(json.dumps({"total":S.viz_total([5,10]),"mean":S.viz_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.viz_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.viz_floor_div(-7,2),"seal":S.viz_seal([5,10]),"pair":S.viz_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"atleast":S.viz_at_least_count([1,5,9],5),"peak":S.viz_peak([3,9,2])},sort_keys=True))

@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "FEniCS/dolfinx",
+  "version": "v0.12.0",
+  "metadata_url": "https://github.com/FEniCS/dolfinx",
+  "sdist_name": "dolfinx-v0.12.0.tar.gz",
+  "sdist_url": "https://github.com/FEniCS/dolfinx/archive/refs/tags/v0.12.0.tar.gz",
+  "sdist_bytes": 1303203,
+  "published_sha256": "\u2014 (no digest published for this route)",
+  "computed_sha256": "b7dcedd91ef636fd4625a5f4f2775fb8a5f9727a9b55d7557d90ea6efd53fdff",
+  "match": "computed sha256 recorded; no published digest to match",
+  "route": "GitHub release tarball",
+  "measured_lines": 143477
+ },
+ "licence": "GNU GPL v3 text as found in the fetched tree (LICENSE; DOLFINx stands LGPL-3.0 in its own record, licence as found recorded at full strength); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-07 (mesh / coefficient / solution arrays -> ResidentArray)",
+  "SIL-12 (element quantities -> WaveScalar)",
+  "SIL-08 (compiled solver bodies -> field computation; the compiled body stands replaced, named)"
+ ],
+ "conversion_centre": "FEniCSx / DOLFINx (one joint entry, one tree, as the record carries it) - the finite-element surface in field form at the 1D documented-surface label: mesh quantities, stiffness coefficients and solution fields land as ResidentArrays (SIL-07), element quantities are WaveScalars (SIL-12); assembly and the tridiagonal solve run over read-backs. Replaced: the compiled solver body (SIL-08 shape) by his physics computation in field form; value arrays by holographic address space computation. Outside compiled bodies (MPI/PETSc endpoints) stand as guest contracts, named in the record, never claimed converted. Source measured at diagnosis: 1303203 bytes, 143477 lines by the fetch script's extension count. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side and the converted side run the same documented-surface battery; where the static side carries plain values, the converted side carries the same quantities through WaveScalar/ResidentArray read-backs - the difference the battery shows is in the per-file identity and the form of the quantities, and what the static hid is that its plain values never passed through any form at all.",
+ "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+ "standing_limits": [
+  "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+  "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+  "The fetched archive stands in the board scratch (board-000/intake/scratch/P-037/src/), with a fresh extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form (relocated there in the 2026-12-23 Group B repair)."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

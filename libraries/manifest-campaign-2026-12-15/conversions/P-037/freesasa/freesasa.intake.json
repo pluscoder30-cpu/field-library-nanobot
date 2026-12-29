@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "freesasa",
+  "version": "2.2.1",
+  "metadata_url": "https://pypi.org/pypi/freesasa/json",
+  "sdist_name": "freesasa-2.2.1.tar.gz",
+  "sdist_url": "https://files.pythonhosted.org/packages/52/fc/1b28f7973952934737387172ef0a40c0ea7cb9a6132264c3e731760f8efa/freesasa-2.2.1.tar.gz",
+  "sdist_bytes": 270138,
+  "published_sha256": "5630e65d619cf6a062028d7c6297afe8c5b18c677c75f1c32a0938399f4f6850",
+  "computed_sha256": "5630e65d619cf6a062028d7c6297afe8c5b18c677c75f1c32a0938399f4f6850",
+  "match": "exact",
+  "route": "PyPI sdist",
+  "measured_lines": 49253
+ },
+ "licence": "MIT (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-07 (coordinates / radii -> ResidentArray)",
+  "SIL-12 (areas / probe quantities -> WaveScalar)",
+  "SIL-08 (compiled C body -> field computation; the compiled body stands replaced, named)"
+ ],
+ "conversion_centre": "FreeSASA's solvent-accessible surface-area surface in field form (Shrake-Rupley at the documented-surface label): atomic coordinates and radii land as ResidentArrays (SIL-07), areas and probe quantities are WaveScalar read-backs (SIL-12); test points are generated on the phi spiral and exposure is judged over read-backs. Replaced: the compiled C body (SIL-08 shape) by his physics computation in field form; plain coordinate arrays by holographic address space computation. Source measured at diagnosis: 270138 bytes, 49253 lines by the fetch script's extension count. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side and the converted side run the same documented-surface battery; where the static side carries plain values, the converted side carries the same quantities through WaveScalar/ResidentArray read-backs - the difference the battery shows is in the per-file identity and the form of the quantities, and what the static hid is that its plain values never passed through any form at all.",
+ "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+ "standing_limits": [
+  "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+  "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+  "The fetched archive stands in the board scratch (board-000/intake/scratch/P-037/src/), with a fresh extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form (relocated there in the 2026-12-23 Group B repair)."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

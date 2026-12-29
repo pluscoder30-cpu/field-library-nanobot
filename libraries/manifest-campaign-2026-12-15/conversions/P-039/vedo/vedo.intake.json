@@ -1,0 +1,38 @@
+{
+  "source": {
+    "project": "vedo",
+    "version": "2026.6.3",
+    "metadata_url": "https://files.pythonhosted.org/packages/b7/d8/138f7eba078bf124dc81586697a194250ed84bd09705232aa1836a90d1d7/vedo-2026.6.3.tar.gz",
+    "sdist_name": "vedo-2026.6.3.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/b7/d8/138f7eba078bf124dc81586697a194250ed84bd09705232aa1836a90d1d7/vedo-2026.6.3.tar.gz",
+    "sdist_bytes": 2717851,
+    "published_sha256": "33c7c9450dfa7622e4aa91f682b63fca2f04a1f992fd9af52fb23b4452f1750b",
+    "computed_sha256": "33c7c9450dfa7622e4aa91f682b63fca2f04a1f992fd9af52fb23b4452f1750b",
+    "match": "exact"
+  },
+  "licence": "MIT License (upstream, in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "L",
+  "sil_tags": [
+    "SIL-01 (2 sample hits)",
+    "SIL-02 (2 sample hits)",
+    "SIL-03 (1 sample hits)",
+    "SIL-05 (84 sample hits)",
+    "SIL-07 (376 sample hits)",
+    "SIL-08 (38 sample hits)",
+    "SIL-09 (24 sample hits)",
+    "SIL-12 (16 sample hits)"
+  ],
+  "conversion_centre": "vedo's documented surface implemented in field form (vedofield): scientific 3D visualisation and mesh analysis \u2014 centroid, bounding box, surface area and signed volume. Vertices and face indices stand resident (SIL-07) and results are WaveScalars (SIL-12). Rendering / display bodies stand as guest contracts, never claimed converted.",
+  "diff_summary": "In place of plain value arrays and plain scalars: resident arrays whose readback alone feeds every deciding computation, and results carried as waveform scalars. The battery is the documented-surface battery (5 tests) run on both the upstream-semantics side and the converted side \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: rendering, display and VTK bodies a deployment binds to are named guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the vedo documented surface, documented-surface battery run on both sides; behaviour capture compared on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN",
+  "_diag": {
+    "lines": 77716,
+    "licence_head": "Files: vedo/fonts/Bongas.* Source: https://www.1001freefonts.com/boogaloo.font Copyright: 2011 John Vargas Beltr\u00e1n, with Reserved Font Name Boogaloo  2020 M. Musy Comment: 2020 subset and polygonized "
+  }
+}

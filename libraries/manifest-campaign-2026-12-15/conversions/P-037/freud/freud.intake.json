@@ -1,0 +1,32 @@
+{
+ "source": {
+  "project": "freud-analysis",
+  "version": "3.6.1",
+  "metadata_url": "https://pypi.org/pypi/freud-analysis/json",
+  "sdist_name": "freud_analysis-3.6.1.tar.gz",
+  "sdist_url": "https://files.pythonhosted.org/packages/a2/ac/d2eeb1d17ffe43c80b132a31aac5a72c74ce0fde82a4d0d93dfd9bd0312f/freud_analysis-3.6.1.tar.gz",
+  "sdist_bytes": 5819805,
+  "published_sha256": "94c57c7e9773bd70b7de35a1088f5db29b10b6b946f67fa91c31aeafc57e7296",
+  "computed_sha256": "94c57c7e9773bd70b7de35a1088f5db29b10b6b946f67fa91c31aeafc57e7296",
+  "match": "exact",
+  "route": "PyPI sdist",
+  "measured_lines": 419141
+ },
+ "licence": "BSD-3-Clause (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+ "tier": "M",
+ "sil_tags": [
+  "SIL-07 (particle positions -> ResidentArray)",
+  "SIL-12 (correlation quantities -> WaveScalar)",
+  "SIL-08 (CPU/GPU silicon analysis bodies -> field computation; the silicon bodies stand replaced, named)"
+ ],
+ "conversion_centre": "freud's particle-system analysis surface in field form: particle positions land as ResidentArrays (SIL-07), correlation quantities (RDF bins, MSD, neighbour counts) are WaveScalar / read-back quantities (SIL-12); minimum-image distances are judged over read-backs. Replaced: the library's CPU/GPU silicon analysis bodies (SIL-08 shape) by his physics computation on the holographic field GPU form - the silicon bodies are the shape replaced, never the machine; plain position arrays by holographic address space computation. Source measured at diagnosis: 5819805 bytes, 419141 lines by the fetch script's extension count. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side and the converted side run the same documented-surface battery; where the static side carries plain values, the converted side carries the same quantities through WaveScalar/ResidentArray read-backs - the difference the battery shows is in the per-file identity and the form of the quantities, and what the static hid is that its plain values never passed through any form at all.",
+ "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+ "standing_limits": [
+  "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+  "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+  "The fetched archive stands in the board scratch (board-000/intake/scratch/P-037/src/), with a fresh extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form (relocated there in the 2026-12-23 Group B repair)."
+ ],
+ "named_failures": [],
+ "grade": "RUN",
+ "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

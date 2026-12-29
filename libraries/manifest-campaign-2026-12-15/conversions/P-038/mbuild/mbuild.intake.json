@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "mBuild",
+    "version": "0.10.9",
+    "metadata_url": "https://github.com/mosdef-hub/mbuild (intake P-038)",
+    "sdist_name": "mbuild-0.10.9.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/aa/54/1f962e0dbf9aadec6bf243fc9c41ae6191f0fd9f251ac3dcdce8ddd96939/mbuild-0.10.9.tar.gz",
+    "sdist_bytes": 437246,
+    "published_sha256": "07b3e0c2cc9412890010411ac08d1bac067f27bf0841552c63dca6588f57588a",
+    "computed_sha256": "07b3e0c2cc9412890010411ac08d1bac067f27bf0841552c63dca6588f57588a",
+    "match": "exact"
+  },
+  "licence": "MIT License (upstream, LICENSE.rst in the fetched sdist); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-02 (2 sample hits)",
+    "SIL-05 (1 sample hits)",
+    "SIL-07 (557 sample hits)",
+    "SIL-08 (9 sample hits)",
+    "SIL-09 (42 sample hits)",
+    "SIL-10 (56 sample hits)",
+    "SIL-12 (161 sample hits)"
+  ],
+  "conversion_centre": "mBuild's core documented surface implemented in field form (mbuildfield): reusable-component assembly \u2014 a Compound whose coordinates stand as rows in a ResidentArray in the holographic store (SIL-07); translation and rotation are computed from the resident readback and re-land as a new ResidentArray; centre of mass and bounding box are computed from the readback and carried as WaveScalars (SIL-12).",
+  "diff_summary": "In place of a plain nested coordinate list mutated in place: resident coordinate rows, transforms decided over the readback, derived quantities as waveform scalars. The battery is the documented-surface battery (5 tests) run on both sides \u2014 named at that label, never as the upstream suite, which is not run on this desk.",
+  "standing_limits": [
+    "Battery label: documented-surface battery \u2014 the upstream project's own test suite is not run on this desk and is not claimed.",
+    "Guest contracts: external structure writers / readers and force-field bodies a deployment binds to are named guest contracts, never claimed converted.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended."
+  ],
+  "grade_note": "CONVERTED-RUN at its label: the mBuild assembly surface (Compound add/translate/rotate, centre of mass, bounding box), documented-surface battery run on both sides; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label.",
+  "grade": "RUN"
+}

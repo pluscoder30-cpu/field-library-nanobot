@@ -1,0 +1,2 @@
+import json, nanopredict as S
+print(json.dumps({"total":S.predict_total([5,10]),"mean":S.predict_mean_floor([10,20,25]),"gate":S.gate_passes(6000),"band":S.predict_band_count([0,50,100,150],0,100),"update":S.update_total([5,10],7),"div":S.predict_floor_div(-7,2),"seal":S.predict_seal([5,10]),"pair":S.predict_pair_seal([1,2],[3]),"stamp":S.last_call_ordered(),"residual":S.predict_residual(10,7),"restotal":S.predict_residual_total([10,20],[7,25]),"projected":S.predict_projected(100,5,3)},sort_keys=True))

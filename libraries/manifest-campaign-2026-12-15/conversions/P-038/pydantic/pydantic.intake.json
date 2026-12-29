@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "pydantic",
+    "version": "2.14.4",
+    "metadata_url": "https://pypi.org/pypi/pydantic/json",
+    "sdist_name": "pydantic-2.14.4.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/8e/25/3ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6/pydantic-2.14.4.tar.gz",
+    "sdist_bytes": 927354,
+    "published_sha256": "7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba",
+    "computed_sha256": "7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 128323
+  },
+  "licence": "MIT License (upstream, LICENSE in the fetched tree); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-12 (scalars -> WaveScalar, resonance computation)",
+    "SIL-10 (serialisation / hash leg -> deterministic bytes and re-derived digest)",
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)"
+  ],
+  "conversion_centre": "Pydantic's data-validation and schema-enforcement surface in field form: field values pass through WaveScalar and every validation judgement - type, minimum, maximum, length - is made on the read-back value, never on a plain-value shadow (the intake's named rule for this entry); serialised forms are the SIL-10 deterministic bytes with the digest re-derived, never trusted stored. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values - plain lists, plain floats, host counters and host RNG - and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The converted schema surface covers the documented core types (int/float/str/bool) and constraints (required, default, ge, le, min_length); the upstream full validator stands in the fetched source in the board scratch.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-038/src/), with its extraction beside it, where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}

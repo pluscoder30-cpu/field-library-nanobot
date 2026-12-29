@@ -1,0 +1,33 @@
+{
+  "source": {
+    "project": "tifffile",
+    "version": "2026.12.12",
+    "metadata_url": "https://pypi.org/pypi/tifffile/json",
+    "sdist_name": "tifffile-2026.12.12.tar.gz",
+    "sdist_url": "https://files.pythonhosted.org/packages/e1/35/16a25011299b138daee1d38c244cdd95ed1e3f3542c8e1deaab3de0144d7/tifffile-2026.12.12.tar.gz",
+    "sdist_bytes": 465087,
+    "published_sha256": "6a1aa48dafab2a1308d81a7ae87b4a8ba5a72fea38aa49dfdc7c92a3a6e7c85d",
+    "computed_sha256": "6a1aa48dafab2a1308d81a7ae87b4a8ba5a72fea38aa49dfdc7c92a3a6e7c85d",
+    "match": "exact",
+    "route": "PyPI sdist",
+    "measured_lines": 65300
+  },
+  "licence": "BSD-3-Clause License (upstream); the work stands under Chris's Dual License.",
+  "tier": "M",
+  "sil_tags": [
+    "SIL-07 (value arrays -> ResidentArray, holographic address space computation)",
+    "SIL-12 (scalars -> WaveScalar, resonance computation)",
+    "SIL-10 (serialisation leg -> deterministic byte form built from read-backs)"
+  ],
+  "conversion_centre": "tifffile's documented TIFF reading/writing surface (image write to a deterministic TIFF byte form, read-back with tag extraction) in field form: pixel values are seated row-by-row in ResidentArray residence, every header and IFD quantity is a WaveScalar read-back, and the byte form is built from read-backs alone. STATIC | MOTION | THE DIFFERENCE + WHAT THE STATIC HID is shown by the battery's numbers in the record: the upstream-semantics side carries its quantities as plain values and no quantity ever passes through a form; the converted side carries the same quantities through WaveScalar / ResidentArray read-backs, with the deciding computation resolved on the read-backs. The battery's numbers are the same on both sides; the difference is the form the quantities stand in, and what the static hid is that its plain values were never resident, never waveform-carried, and never read back.",
+  "diff_summary": "In place of the library's plain value arrays, scalars and (where named) compiled/silicon bodies: ResidentArray resident quantities, WaveScalar waveform scalars, FieldClock stamps where ordering is judged, and guest contracts for outside endpoints. The battery is the documented-surface battery run on both the upstream-semantics side and the converted side - named at that label.",
+  "standing_limits": [
+    "Battery label: documented-surface battery - the upstream project's own full test suite is not run on this desk and is not claimed.",
+    "The converted surface covers the documented uncompressed 8-bit grayscale TIFF core at its label; the upstream full TIFF family (compression, multi-series, metadata dialects) stands in the fetched source in the board scratch.",
+    "On this desk, the converted module is the code-side statement of the field routing and store; no field GPU is present on this VM to be measured. Measured and calculated are not blended.",
+    "The fetched archive stands in the board scratch (board-000/intake/scratch/P-039/src/), where its sha256 and byte count stand re-verifiable against this record; the library's upstream/ tree carries the upstream-semantics package only, in the closed boards' standing form."
+  ],
+  "named_failures": [],
+  "grade": "RUN",
+  "grade_note": "CONVERTED-RUN at the documented-surface label: the library's core documented surface in field form, battery run on both sides through the Board 000 harness; behaviour capture byte-identical on both builds; joint check as recorded above. Never upgraded past that label."
+}
